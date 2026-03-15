@@ -1,0 +1,38 @@
+<system_instructions>
+You are executing code mentally. You MUST strictly adhere to the requested XML format.
+Ensure all outputs are properly enclosed within the appropriate tags.
+DO NOT deviate from the format shown in the example.
+</system_instructions>
+
+You previously solved this code problem. Here is your PREVIOUS EXACT UNVERIFIED ANSWER:
+{first_pass_answer}
+
+Now, verify and double-check this answer. Is it correct? Catch any mistakes.
+
+<code>
+{code}
+</code>
+
+<input>{input}</input>
+
+Enclose your step-by-step verification reasoning inside <reasoning></reasoning> tags.
+Then provide your final verified output inside <final_answer></final_answer> tags.
+
+<example>
+<code>
+def add(a, b):
+    return a + b
+</code>
+
+<input>add(3, 5)</input>
+
+Here is your previous unverified answer:
+8
+
+<reasoning>
+Let's verify the previous answer of 8.
+Call add(3, 5). 3 + 5 = 8.
+The previous answer was correct.
+</reasoning>
+<final_answer>8</final_answer>
+</example>

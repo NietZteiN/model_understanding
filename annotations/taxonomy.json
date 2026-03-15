@@ -1,0 +1,124 @@
+{
+    "taxonomy": [
+        {
+            "id": "HEX_LITERAL",
+            "category": "literal",
+            "description": "Decimal integer converted to hexadecimal representation",
+            "example": "2 -> 0x2",
+            "levels": [
+                "L1",
+                "L2",
+                "L3"
+            ]
+        },
+        {
+            "id": "BOOL_TRICK",
+            "category": "literal",
+            "description": "Boolean true/false converted to logical not of empty array (JS)",
+            "example": "false -> ![], true -> !![]",
+            "levels": [
+                "L1",
+                "L2",
+                "L3"
+            ]
+        },
+        {
+            "id": "RENAME",
+            "category": "rename",
+            "description": "Identifier renamed to an opaque, hash-like, or shortened name",
+            "example": "s_list -> var_635c, n -> a",
+            "levels": [
+                "L1",
+                "L3"
+            ]
+        },
+        {
+            "id": "HEX_RENAME",
+            "category": "rename",
+            "description": "Identifier renamed to a hex-encoded name",
+            "example": "n -> _0x4f2a, fibfib -> _0x1a2b3c",
+            "levels": [
+                "L2",
+                "L3"
+            ]
+        },
+        {
+            "id": "ADVERSARIAL_RENAME",
+            "category": "rename",
+            "description": "Identifier renamed to a semantically misleading name from another domain",
+            "example": "fibfib -> smoothArea, s_list -> exclude_dirs",
+            "levels": [
+                "L1b"
+            ]
+        },
+        {
+            "id": "DISPATCH_TABLE",
+            "category": "structural",
+            "description": "Operators wrapped in an object with method keys (JS L2/L3)",
+            "example": "const HHlQug = { 'OoYdt': function(x, y) { return x == y; } }",
+            "levels": [
+                "L2",
+                "L3"
+            ]
+        },
+        {
+            "id": "DISPATCH_CALL",
+            "category": "structural",
+            "description": "Direct operator replaced by a method call from a dispatch table (JS L2/L3)",
+            "example": "len == 1 -> HHlQug['OoYdt'](len, 0x1)",
+            "levels": [
+                "L2",
+                "L3"
+            ]
+        },
+        {
+            "id": "PROP_ACCESS_BRACKET",
+            "category": "structural",
+            "description": "Dot property access replaced by bracket notation with string literal",
+            "example": "string.length -> string['length']",
+            "levels": [
+                "L1",
+                "L2",
+                "L3"
+            ]
+        },
+        {
+            "id": "COMMA_EXPR",
+            "category": "structural",
+            "description": "Multiple statements or conditions collapsed into a single comma expression",
+            "example": "if(a) {b=1} -> a && (b=1)",
+            "levels": [
+                "L1"
+            ]
+        },
+        {
+            "id": "IF_TO_LOGICAL_AND",
+            "category": "structural",
+            "description": "If statement replaced by logical AND/OR short-circuiting",
+            "example": "if (a) { b.push(i) } -> a && b['push'](i)",
+            "levels": [
+                "L1"
+            ]
+        },
+        {
+            "id": "STATE_MACHINE_FLATTEN",
+            "category": "structural",
+            "description": "Linear control flow flattened into a while-loop and state variable dispatcher (Py L2/L3)",
+            "example": "while state < 5: if state == 0: ... state += 1",
+            "levels": [
+                "L2",
+                "L3"
+            ]
+        },
+        {
+            "id": "INTRO_STATE_VAR",
+            "category": "structural",
+            "description": "New state variable introduced for control flow flattening (Py L2/L3)",
+            "example": "state_1578 = 0",
+            "levels": [
+                "L2",
+                "L3"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,77 @@
+{
+  "snippet_id": "Python/74",
+  "language": "Python",
+  "obfuscation_level": "L2",
+  "base_level": "L0",
+  "code": "def myFunct(lst1, lst2):\n\n    state_6306 = 0\n\n    while state_6306 < 5:\n\n        if state_6306 == 0:\n\n            l1 = 0\n\n            state_6306 += 1\n\n        if state_6306 == 1:\n\n            for st in lst1:\n\n                l1 += len(st)\n\n            state_6306 += 1\n\n        if state_6306 == 2:\n\n            l2 = 0\n\n            state_6306 += 1\n\n        if state_6306 == 3:\n\n            for st in lst2:\n\n                l2 += len(st)\n\n            state_6306 += 1\n\n        if state_6306 == 4:\n\n            if l1 <= l2:\n\n                return lst1\n\n            else:\n\n                return lst2\n\n            state_6306 += 1",
+  "stable_units": [
+    {
+      "unit_id": "U_ROOT",
+      "kind": "function",
+      "description": "Main function/snippet container",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 45,
+        "end_col": 27
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "ann_id": "A1",
+      "label": "INTRO_STATE_VAR",
+      "category": "structural",
+      "span": {
+        "start_line": 3,
+        "start_col": 4,
+        "end_line": 3,
+        "end_col": 18
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A2",
+      "label": "STATE_MACHINE_FLATTEN",
+      "category": "structural",
+      "span": {
+        "start_line": 3,
+        "start_col": 2,
+        "end_line": 45,
+        "end_col": 27
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 2,
+          "start_col": 0,
+          "end_line": 11,
+          "end_col": 19
+        }
+      }
+    },
+    {
+      "ann_id": "A_M_M2mm",
+      "label": "STATE_MACHINE_FLATTEN",
+      "category": "structural",
+      "span": {
+        "start_line": 3,
+        "start_col": 2,
+        "end_line": 45,
+        "end_col": 27
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 2,
+          "start_col": 0,
+          "end_line": 11,
+          "end_col": 19
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M2mm"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "snippet_id": "Python/104",
+  "language": "Python",
+  "obfuscation_level": "L2",
+  "base_level": "L0",
+  "code": "def myFunct(x):\n\n    state_9919 = 0\n\n    while state_9919 < 3:\n\n        if state_9919 == 0:\n\n            odd_digit_elements = []\n\n            state_9919 += 1\n\n        if state_9919 == 1:\n\n            for i in x:\n\n                if all((int(c) % 2 == 1 for c in str(i))):\n\n                    odd_digit_elements.append(i)\n\n            state_9919 += 1\n\n        if state_9919 == 2:\n\n            return sorted(odd_digit_elements)\n\n            state_9919 += 1",
+  "stable_units": [
+    {
+      "unit_id": "U_ROOT",
+      "kind": "function",
+      "description": "Main function/snippet container",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 27,
+        "end_col": 27
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "ann_id": "A10",
+      "label": "INTRO_STATE_VAR",
+      "category": "structural",
+      "span": {
+        "start_line": 3,
+        "start_col": 4,
+        "end_line": 3,
+        "end_col": 18
+      },
+      "notes": "Auto-detected rename: state_9919"
+    },
+    {
+      "ann_id": "A11",
+      "label": "STATE_MACHINE_FLATTEN",
+      "category": "structural",
+      "span": {
+        "start_line": 3,
+        "start_col": 1,
+        "end_line": 27,
+        "end_col": 27
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 0,
+          "end_line": 11,
+          "end_col": 37
+        }
+      }
+    },
+    {
+      "ann_id": "A_M_M11mm",
+      "label": "STATE_MACHINE_FLATTEN",
+      "category": "structural",
+      "span": {
+        "start_line": 3,
+        "start_col": 1,
+        "end_line": 27,
+        "end_col": 27
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 0,
+          "end_line": 11,
+          "end_col": 37
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M11mm"
+    }
+  ]
+}

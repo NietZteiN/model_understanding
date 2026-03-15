@@ -1,0 +1,36 @@
+<system_instructions>
+You are executing code mentally. You MUST strictly adhere to the requested XML format.
+Ensure all outputs are properly enclosed within the appropriate tags.
+DO NOT deviate from the format shown in the example.
+</system_instructions>
+
+Solve this code problem. You have unlimited tokens for your response.
+
+Here is an example problem and solution:
+
+<example>
+<code>
+def double(n):
+    return n * 2
+</code>
+
+<input>5</input>
+
+<reasoning>
+Call double(5).
+  Calculation: 5 * 2 = 10
+The result is 10.
+</reasoning>
+<final_answer>10</final_answer>
+</example>
+
+
+Now solve this NEW problem using the EXACT same structure.
+
+<code>
+{code}
+</code>
+
+<input>{input}</input>
+
+<reasoning>

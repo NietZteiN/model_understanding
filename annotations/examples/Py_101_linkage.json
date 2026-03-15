@@ -1,0 +1,378 @@
+{
+  "snippet_id": "Python/101",
+  "language": "python",
+  "unit_map": [
+    {
+      "unit_id": "U1",
+      "kind": "function",
+      "description": "Main function (myFunct / password_reset_email_context)",
+      "spans": {
+        "L0": {
+          "sl": 1,
+          "sc": 0,
+          "el": 21,
+          "ec": 26
+        },
+        "L1": {
+          "sl": 1,
+          "sc": 0,
+          "el": 21,
+          "ec": 28
+        },
+        "L1b": {
+          "sl": 1,
+          "sc": 0,
+          "el": 21,
+          "ec": 30
+        },
+        "L2": {
+          "sl": 1,
+          "sc": 0,
+          "el": 45,
+          "ec": 30
+        },
+        "L3": {
+          "sl": 1,
+          "sc": 0,
+          "el": 45,
+          "ec": 30
+        }
+      }
+    },
+    {
+      "unit_id": "U2",
+      "kind": "parameter",
+      "description": "Function parameter",
+      "spans": {
+        "L0": {
+          "sl": 1,
+          "sc": 12,
+          "el": 1,
+          "ec": 14
+        },
+        "L1": {
+          "sl": 1,
+          "sc": 12,
+          "el": 1,
+          "ec": 20
+        },
+        "L1b": {
+          "sl": 1,
+          "sc": 33,
+          "el": 1,
+          "ec": 40
+        },
+        "L2": {
+          "sl": 1,
+          "sc": 12,
+          "el": 1,
+          "ec": 14
+        },
+        "L3": {
+          "sl": 1,
+          "sc": 12,
+          "el": 1,
+          "ec": 20
+        }
+      },
+      "transforms": {
+        "L0→L1": [
+          "RENAME"
+        ],
+        "L0→L1b": [
+          "ADVERSARIAL_RENAME"
+        ],
+        "L0→L2": [],
+        "L0→L3": [
+          "RENAME"
+        ]
+      }
+    },
+    {
+      "unit_id": "U3",
+      "kind": "conditional",
+      "description": "Empty-check guard",
+      "spans": {
+        "L0": {
+          "sl": 3,
+          "sc": 4,
+          "el": 5,
+          "ec": 17
+        },
+        "L1": {
+          "sl": 3,
+          "sc": 4,
+          "el": 5,
+          "ec": 17
+        },
+        "L1b": {
+          "sl": 3,
+          "sc": 4,
+          "el": 5,
+          "ec": 17
+        },
+        "L2": {
+          "sl": 7,
+          "sc": 8,
+          "el": 13,
+          "ec": 30
+        },
+        "L3": {
+          "sl": 7,
+          "sc": 8,
+          "el": 13,
+          "ec": 30
+        }
+      },
+      "transforms": {
+        "L0→L1": [
+          "RENAME"
+        ],
+        "L0→L1b": [
+          "ADVERSARIAL_RENAME"
+        ],
+        "L0→L2": [
+          "STATE_MACHINE_FLATTEN"
+        ],
+        "L0→L3": [
+          "STATE_MACHINE_FLATTEN",
+          "RENAME"
+        ]
+      }
+    },
+    {
+      "unit_id": "U4",
+      "kind": "assignment",
+      "description": "Accumulator init (s_list/var_635c/exclude_dirs = [])",
+      "spans": {
+        "L0": {
+          "sl": 7,
+          "sc": 4,
+          "el": 7,
+          "ec": 16
+        },
+        "L1": {
+          "sl": 7,
+          "sc": 4,
+          "el": 7,
+          "ec": 18
+        },
+        "L1b": {
+          "sl": 7,
+          "sc": 4,
+          "el": 7,
+          "ec": 22
+        },
+        "L2": {
+          "sl": 15,
+          "sc": 8,
+          "el": 19,
+          "ec": 30
+        },
+        "L3": {
+          "sl": 15,
+          "sc": 8,
+          "el": 19,
+          "ec": 30
+        }
+      },
+      "transforms": {
+        "L0→L1": [
+          "RENAME"
+        ],
+        "L0→L1b": [
+          "ADVERSARIAL_RENAME"
+        ],
+        "L0→L2": [
+          "STATE_MACHINE_FLATTEN"
+        ],
+        "L0→L3": [
+          "STATE_MACHINE_FLATTEN",
+          "RENAME"
+        ]
+      }
+    },
+    {
+      "unit_id": "U5",
+      "kind": "loop",
+      "description": "Character iteration loop",
+      "spans": {
+        "L0": {
+          "sl": 9,
+          "sc": 4,
+          "el": 17,
+          "ec": 38
+        },
+        "L1": {
+          "sl": 9,
+          "sc": 4,
+          "el": 17,
+          "ec": 41
+        },
+        "L1b": {
+          "sl": 9,
+          "sc": 4,
+          "el": 17,
+          "ec": 41
+        },
+        "L2": {
+          "sl": 21,
+          "sc": 8,
+          "el": 33,
+          "ec": 30
+        },
+        "L3": {
+          "sl": 21,
+          "sc": 8,
+          "el": 33,
+          "ec": 30
+        }
+      },
+      "transforms": {
+        "L0→L1": [
+          "RENAME"
+        ],
+        "L0→L1b": [
+          "ADVERSARIAL_RENAME"
+        ],
+        "L0→L2": [
+          "STATE_MACHINE_FLATTEN"
+        ],
+        "L0→L3": [
+          "STATE_MACHINE_FLATTEN",
+          "RENAME"
+        ]
+      }
+    },
+    {
+      "unit_id": "U6",
+      "kind": "assignment",
+      "description": "Join operation",
+      "spans": {
+        "L0": {
+          "sl": 19,
+          "sc": 4,
+          "el": 19,
+          "ec": 30
+        },
+        "L1": {
+          "sl": 19,
+          "sc": 4,
+          "el": 19,
+          "ec": 32
+        },
+        "L1b": {
+          "sl": 19,
+          "sc": 4,
+          "el": 19,
+          "ec": 40
+        },
+        "L2": {
+          "sl": 35,
+          "sc": 8,
+          "el": 39,
+          "ec": 30
+        },
+        "L3": {
+          "sl": 35,
+          "sc": 8,
+          "el": 39,
+          "ec": 30
+        }
+      },
+      "transforms": {
+        "L0→L1": [
+          "RENAME"
+        ],
+        "L0→L1b": [
+          "ADVERSARIAL_RENAME"
+        ],
+        "L0→L2": [
+          "STATE_MACHINE_FLATTEN"
+        ],
+        "L0→L3": [
+          "STATE_MACHINE_FLATTEN",
+          "RENAME"
+        ]
+      }
+    },
+    {
+      "unit_id": "U7",
+      "kind": "return",
+      "description": "Return split result",
+      "spans": {
+        "L0": {
+          "sl": 21,
+          "sc": 4,
+          "el": 21,
+          "ec": 26
+        },
+        "L1": {
+          "sl": 21,
+          "sc": 4,
+          "el": 21,
+          "ec": 28
+        },
+        "L1b": {
+          "sl": 21,
+          "sc": 4,
+          "el": 21,
+          "ec": 30
+        },
+        "L2": {
+          "sl": 41,
+          "sc": 8,
+          "el": 45,
+          "ec": 30
+        },
+        "L3": {
+          "sl": 41,
+          "sc": 8,
+          "el": 45,
+          "ec": 30
+        }
+      },
+      "transforms": {
+        "L0→L1": [
+          "RENAME"
+        ],
+        "L0→L1b": [
+          "ADVERSARIAL_RENAME"
+        ],
+        "L0→L2": [
+          "STATE_MACHINE_FLATTEN"
+        ],
+        "L0→L3": [
+          "STATE_MACHINE_FLATTEN",
+          "RENAME"
+        ]
+      }
+    }
+  ],
+  "level_summary": {
+    "L0→L1": {
+      "rename": 3,
+      "literal": 0,
+      "structural_py": 0,
+      "formatting": 0
+    },
+    "L0→L1b": {
+      "rename": 4,
+      "literal": 0,
+      "structural_py": 0,
+      "formatting": 0
+    },
+    "L0→L2": {
+      "rename": 1,
+      "literal": 0,
+      "structural_py": 7,
+      "formatting": 0
+    },
+    "L0→L3": {
+      "rename": 3,
+      "literal": 0,
+      "structural_py": 5,
+      "formatting": 0
+    }
+  }
+}

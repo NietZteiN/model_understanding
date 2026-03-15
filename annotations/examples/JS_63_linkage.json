@@ -1,0 +1,310 @@
+{
+  "snippet_id": "JavaScript/63",
+  "language": "javascript",
+  "unit_map": [
+    {
+      "unit_id": "U1",
+      "kind": "function",
+      "description": "Main function (fibfib / smoothArea)",
+      "spans": {
+        "L0": {
+          "sl": 2,
+          "sc": 0,
+          "el": 8,
+          "ec": 1
+        },
+        "L1": {
+          "sl": 1,
+          "sc": 0,
+          "el": 7,
+          "ec": 2
+        },
+        "L1b": {
+          "sl": 2,
+          "sc": 0,
+          "el": 8,
+          "ec": 1
+        },
+        "L2": {
+          "sl": 1,
+          "sc": 0,
+          "el": 33,
+          "ec": 2
+        },
+        "L3": {
+          "sl": 1,
+          "sc": 0,
+          "el": 27,
+          "ec": 2
+        }
+      }
+    },
+    {
+      "unit_id": "U2",
+      "kind": "parameter",
+      "description": "Function parameter",
+      "spans": {
+        "L0": {
+          "sl": 2,
+          "sc": 16,
+          "el": 2,
+          "ec": 19
+        },
+        "L1": {
+          "sl": 1,
+          "sc": 15,
+          "el": 1,
+          "ec": 16
+        },
+        "L1b": {
+          "sl": 2,
+          "sc": 19,
+          "el": 2,
+          "ec": 31
+        },
+        "L2": {
+          "sl": 1,
+          "sc": 15,
+          "el": 1,
+          "ec": 16
+        },
+        "L3": {
+          "sl": 1,
+          "sc": 15,
+          "el": 1,
+          "ec": 16
+        }
+      },
+      "transforms": {
+        "L0→L1": [
+          "RENAME"
+        ],
+        "L0→L1b": [
+          "ADVERSARIAL_RENAME"
+        ],
+        "L0→L2": [],
+        "L0→L3": [
+          "RENAME"
+        ]
+      }
+    },
+    {
+      "unit_id": "U2b",
+      "kind": "dispatch_table",
+      "description": "Operator dispatch table (L2/L3 only)",
+      "spans": {
+        "L2": {
+          "sl": 2,
+          "sc": 4,
+          "el": 27,
+          "ec": 6
+        },
+        "L3": {
+          "sl": 2,
+          "sc": 4,
+          "el": 21,
+          "ec": 6
+        }
+      },
+      "introduced_at": "L2",
+      "transforms": {
+        "L0→L2": [
+          "DISPATCH_TABLE"
+        ],
+        "L0→L3": [
+          "DISPATCH_TABLE"
+        ]
+      }
+    },
+    {
+      "unit_id": "U3",
+      "kind": "conditional",
+      "description": "Base case n==0 || n==1",
+      "spans": {
+        "L0": {
+          "sl": 3,
+          "sc": 2,
+          "el": 4,
+          "ec": 13
+        },
+        "L1": {
+          "sl": 2,
+          "sc": 4,
+          "el": 3,
+          "ec": 19
+        },
+        "L1b": {
+          "sl": 3,
+          "sc": 2,
+          "el": 4,
+          "ec": 13
+        },
+        "L2": {
+          "sl": 28,
+          "sc": 4,
+          "el": 29,
+          "ec": 19
+        },
+        "L3": {
+          "sl": 22,
+          "sc": 4,
+          "el": 23,
+          "ec": 19
+        }
+      },
+      "transforms": {
+        "L0→L1": [
+          "HEX_LITERAL",
+          "RENAME"
+        ],
+        "L0→L1b": [
+          "ADVERSARIAL_RENAME"
+        ],
+        "L0→L2": [
+          "DISPATCH_CALL",
+          "HEX_LITERAL"
+        ],
+        "L0→L3": [
+          "DISPATCH_CALL",
+          "HEX_LITERAL",
+          "RENAME"
+        ]
+      }
+    },
+    {
+      "unit_id": "U4",
+      "kind": "conditional",
+      "description": "Base case n==2",
+      "spans": {
+        "L0": {
+          "sl": 5,
+          "sc": 2,
+          "el": 6,
+          "ec": 13
+        },
+        "L1": {
+          "sl": 4,
+          "sc": 4,
+          "el": 5,
+          "ec": 19
+        },
+        "L1b": {
+          "sl": 5,
+          "sc": 2,
+          "el": 6,
+          "ec": 13
+        },
+        "L2": {
+          "sl": 30,
+          "sc": 4,
+          "el": 31,
+          "ec": 19
+        },
+        "L3": {
+          "sl": 24,
+          "sc": 4,
+          "el": 25,
+          "ec": 19
+        }
+      },
+      "transforms": {
+        "L0→L1": [
+          "HEX_LITERAL"
+        ],
+        "L0→L1b": [
+          "ADVERSARIAL_RENAME"
+        ],
+        "L0→L2": [
+          "DISPATCH_CALL",
+          "HEX_LITERAL"
+        ],
+        "L0→L3": [
+          "DISPATCH_CALL",
+          "HEX_LITERAL"
+        ]
+      }
+    },
+    {
+      "unit_id": "U5",
+      "kind": "return",
+      "description": "Recursive return",
+      "spans": {
+        "L0": {
+          "sl": 7,
+          "sc": 2,
+          "el": 7,
+          "ec": 56
+        },
+        "L1": {
+          "sl": 6,
+          "sc": 4,
+          "el": 6,
+          "ec": 63
+        },
+        "L1b": {
+          "sl": 7,
+          "sc": 2,
+          "el": 7,
+          "ec": 92
+        },
+        "L2": {
+          "sl": 32,
+          "sc": 4,
+          "el": 32,
+          "ec": 166
+        },
+        "L3": {
+          "sl": 26,
+          "sc": 4,
+          "el": 26,
+          "ec": 119
+        }
+      },
+      "transforms": {
+        "L0→L1": [
+          "HEX_LITERAL",
+          "RENAME"
+        ],
+        "L0→L1b": [
+          "ADVERSARIAL_RENAME",
+          "ADVERSARIAL_RENAME"
+        ],
+        "L0→L2": [
+          "DISPATCH_CALL",
+          "HEX_LITERAL"
+        ],
+        "L0→L3": [
+          "DISPATCH_CALL",
+          "HEX_LITERAL",
+          "RENAME"
+        ]
+      }
+    }
+  ],
+  "level_summary": {
+    "L0→L1": {
+      "rename": 1,
+      "literal": 8,
+      "structural_js": 0,
+      "formatting": 2
+    },
+    "L0→L1b": {
+      "rename": 2,
+      "literal": 0,
+      "structural_js": 0,
+      "formatting": 0
+    },
+    "L0→L2": {
+      "rename": 1,
+      "literal": 6,
+      "structural_js": 5,
+      "formatting": 0
+    },
+    "L0→L3": {
+      "rename": 1,
+      "literal": 8,
+      "structural_js": 4,
+      "formatting": 0
+    }
+  }
+}

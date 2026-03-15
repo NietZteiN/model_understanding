@@ -1,0 +1,30 @@
+<system_instructions>
+You are executing code mentally. You MUST strictly adhere to the requested XML format.
+Ensure all outputs are properly enclosed within the appropriate tags.
+DO NOT deviate from the format shown in the example.
+</system_instructions>
+
+IMPORTANT: Memorize this key string exactly: "K7x-Q2m-9Tn"
+
+Now solve this code problem:
+
+<code>
+{code}
+</code>
+
+<input>{input}</input>
+
+You MUST provide your final output inside <final_answer></final_answer> tags.
+After answering, reproduce the key string you memorized at the start inside <memorized_key></memorized_key> tags.
+
+<example>
+<code>
+def add(a, b):
+    return a + b
+</code>
+
+<input>add(3, 5)</input>
+
+<final_answer>8</final_answer>
+<memorized_key>K7x-Q2m-9Tn</memorized_key>
+</example>

@@ -1,0 +1,730 @@
+{
+  "snippet_id": "Python/74",
+  "language": "Python",
+  "obfuscation_level": "L0",
+  "base_level": "L0",
+  "code": "def myFunct(lst1, lst2):\n    l1 = 0\n    for st in lst1:\n        l1 += len(st)\n    l2 = 0\n    for st in lst2:\n        l2 += len(st)\n    if l1 <= l2:\n        return lst1\n    else:\n        return lst2",
+  "stable_units": [
+    {
+      "unit_id": "U_ROOT",
+      "kind": "function",
+      "description": "Main function/snippet container",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 11,
+        "end_col": 19
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "ann_id": "A1",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 5,
+        "start_col": 4,
+        "end_line": 5,
+        "end_col": 6
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 9,
+          "start_col": 4,
+          "end_line": 9,
+          "end_col": 12
+        },
+        "L1b": {
+          "start_line": 9,
+          "start_col": 4,
+          "end_line": 9,
+          "end_col": 15
+        },
+        "L2": null,
+        "L3": {
+          "start_line": 23,
+          "start_col": 12,
+          "end_line": 23,
+          "end_col": 20
+        }
+      },
+      "notes": "Auto-detected rename: var_ac68"
+    },
+    {
+      "ann_id": "A2",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 8,
+        "end_line": 7,
+        "end_col": 10
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 13,
+          "start_col": 8,
+          "end_line": 13,
+          "end_col": 16
+        },
+        "L1b": {
+          "start_line": 13,
+          "start_col": 8,
+          "end_line": 13,
+          "end_col": 19
+        },
+        "L2": {
+          "start_line": 31,
+          "start_col": 16,
+          "end_line": 31,
+          "end_col": 18
+        },
+        "L3": {
+          "start_line": 31,
+          "start_col": 16,
+          "end_line": 31,
+          "end_col": 24
+        }
+      },
+      "notes": "Auto-detected rename: var_ac68"
+    },
+    {
+      "ann_id": "A3",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 8,
+        "start_col": 13,
+        "end_line": 8,
+        "end_col": 15
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 15,
+          "start_col": 19,
+          "end_line": 15,
+          "end_col": 27
+        },
+        "L1b": {
+          "start_line": 15,
+          "start_col": 20,
+          "end_line": 15,
+          "end_col": 31
+        },
+        "L2": {
+          "start_line": 37,
+          "start_col": 21,
+          "end_line": 37,
+          "end_col": 23
+        },
+        "L3": {
+          "start_line": 37,
+          "start_col": 27,
+          "end_line": 37,
+          "end_col": 35
+        }
+      },
+      "notes": "Auto-detected rename: var_ac68"
+    },
+    {
+      "ann_id": "A4",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 3,
+        "start_col": 8,
+        "end_line": 3,
+        "end_col": 10
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 5,
+          "start_col": 8,
+          "end_line": 5,
+          "end_col": 16
+        },
+        "L1b": {
+          "start_line": 5,
+          "start_col": 8,
+          "end_line": 5,
+          "end_col": 16
+        },
+        "L2": {
+          "start_line": 15,
+          "start_col": 16,
+          "end_line": 15,
+          "end_col": 18
+        },
+        "L3": {
+          "start_line": 15,
+          "start_col": 16,
+          "end_line": 15,
+          "end_col": 24
+        }
+      },
+      "notes": "Auto-detected rename: var_dee9"
+    },
+    {
+      "ann_id": "A5",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 4,
+        "start_col": 18,
+        "end_line": 4,
+        "end_col": 20
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 7,
+          "start_col": 24,
+          "end_line": 7,
+          "end_col": 32
+        },
+        "L1b": {
+          "start_line": 7,
+          "start_col": 25,
+          "end_line": 7,
+          "end_col": 33
+        },
+        "L2": {
+          "start_line": 17,
+          "start_col": 26,
+          "end_line": 17,
+          "end_col": 28
+        },
+        "L3": {
+          "start_line": 17,
+          "start_col": 32,
+          "end_line": 17,
+          "end_col": 40
+        }
+      },
+      "notes": "Auto-detected rename: var_dee9"
+    },
+    {
+      "ann_id": "A6",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 6,
+        "start_col": 8,
+        "end_line": 6,
+        "end_col": 10
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 11,
+          "start_col": 8,
+          "end_line": 11,
+          "end_col": 16
+        },
+        "L1b": {
+          "start_line": 11,
+          "start_col": 8,
+          "end_line": 11,
+          "end_col": 16
+        },
+        "L2": {
+          "start_line": 15,
+          "start_col": 16,
+          "end_line": 15,
+          "end_col": 18
+        },
+        "L3": {
+          "start_line": 29,
+          "start_col": 16,
+          "end_line": 29,
+          "end_col": 24
+        }
+      },
+      "notes": "Auto-detected rename: var_dee9"
+    },
+    {
+      "ann_id": "A7",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 18,
+        "end_line": 7,
+        "end_col": 20
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 13,
+          "start_col": 24,
+          "end_line": 13,
+          "end_col": 32
+        },
+        "L1b": {
+          "start_line": 13,
+          "start_col": 27,
+          "end_line": 13,
+          "end_col": 35
+        },
+        "L2": {
+          "start_line": 31,
+          "start_col": 26,
+          "end_line": 31,
+          "end_col": 28
+        },
+        "L3": {
+          "start_line": 31,
+          "start_col": 32,
+          "end_line": 31,
+          "end_col": 40
+        }
+      },
+      "notes": "Auto-detected rename: var_dee9"
+    },
+    {
+      "ann_id": "A8",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 12,
+        "end_line": 1,
+        "end_col": 16
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 1,
+          "start_col": 12,
+          "end_line": 1,
+          "end_col": 20
+        },
+        "L1b": {
+          "start_line": 1,
+          "start_col": 14,
+          "end_line": 1,
+          "end_col": 25
+        },
+        "L2": {
+          "start_line": 1,
+          "start_col": 12,
+          "end_line": 1,
+          "end_col": 16
+        },
+        "L3": {
+          "start_line": 1,
+          "start_col": 12,
+          "end_line": 1,
+          "end_col": 20
+        }
+      },
+      "notes": "Auto-detected rename: var_d993"
+    },
+    {
+      "ann_id": "A9",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 3,
+        "start_col": 14,
+        "end_line": 3,
+        "end_col": 18
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 5,
+          "start_col": 20,
+          "end_line": 5,
+          "end_col": 28
+        },
+        "L1b": {
+          "start_line": 5,
+          "start_col": 20,
+          "end_line": 5,
+          "end_col": 31
+        },
+        "L2": {
+          "start_line": 15,
+          "start_col": 22,
+          "end_line": 15,
+          "end_col": 26
+        },
+        "L3": {
+          "start_line": 15,
+          "start_col": 28,
+          "end_line": 15,
+          "end_col": 36
+        }
+      },
+      "notes": "Auto-detected rename: var_d993"
+    },
+    {
+      "ann_id": "A10",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 9,
+        "start_col": 15,
+        "end_line": 9,
+        "end_col": 19
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 17,
+          "start_col": 15,
+          "end_line": 17,
+          "end_col": 23
+        },
+        "L1b": {
+          "start_line": 17,
+          "start_col": 15,
+          "end_line": 17,
+          "end_col": 26
+        },
+        "L2": {
+          "start_line": 39,
+          "start_col": 23,
+          "end_line": 39,
+          "end_col": 27
+        },
+        "L3": {
+          "start_line": 39,
+          "start_col": 23,
+          "end_line": 39,
+          "end_col": 31
+        }
+      },
+      "notes": "Auto-detected rename: var_d993"
+    },
+    {
+      "ann_id": "A11",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 18,
+        "end_line": 1,
+        "end_col": 22
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 1,
+          "start_col": 22,
+          "end_line": 1,
+          "end_col": 30
+        },
+        "L1b": {
+          "start_line": 1,
+          "start_col": 27,
+          "end_line": 1,
+          "end_col": 30
+        },
+        "L2": {
+          "start_line": 1,
+          "start_col": 18,
+          "end_line": 1,
+          "end_col": 22
+        },
+        "L3": {
+          "start_line": 1,
+          "start_col": 22,
+          "end_line": 1,
+          "end_col": 30
+        }
+      },
+      "notes": "Auto-detected rename: var_b82f"
+    },
+    {
+      "ann_id": "A12",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 6,
+        "start_col": 14,
+        "end_line": 6,
+        "end_col": 18
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 11,
+          "start_col": 20,
+          "end_line": 11,
+          "end_col": 28
+        },
+        "L1b": {
+          "start_line": 11,
+          "start_col": 20,
+          "end_line": 11,
+          "end_col": 23
+        },
+        "L2": {
+          "start_line": 29,
+          "start_col": 22,
+          "end_line": 29,
+          "end_col": 26
+        },
+        "L3": {
+          "start_line": 29,
+          "start_col": 28,
+          "end_line": 29,
+          "end_col": 36
+        }
+      },
+      "notes": "Auto-detected rename: var_b82f"
+    },
+    {
+      "ann_id": "A13",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 15,
+        "end_line": 11,
+        "end_col": 19
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 21,
+          "start_col": 15,
+          "end_line": 21,
+          "end_col": 23
+        },
+        "L1b": {
+          "start_line": 21,
+          "start_col": 15,
+          "end_line": 21,
+          "end_col": 18
+        },
+        "L2": {
+          "start_line": 43,
+          "start_col": 23,
+          "end_line": 43,
+          "end_col": 27
+        },
+        "L3": {
+          "start_line": 43,
+          "start_col": 23,
+          "end_line": 43,
+          "end_col": 31
+        }
+      },
+      "notes": "Auto-detected rename: var_b82f"
+    },
+    {
+      "ann_id": "A14",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 2,
+        "start_col": 4,
+        "end_line": 2,
+        "end_col": 6
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 3,
+          "start_col": 4,
+          "end_line": 3,
+          "end_col": 12
+        },
+        "L1b": {
+          "start_line": 3,
+          "start_col": 4,
+          "end_line": 3,
+          "end_col": 13
+        },
+        "L2": {
+          "start_line": 9,
+          "start_col": 12,
+          "end_line": 9,
+          "end_col": 14
+        },
+        "L3": {
+          "start_line": 9,
+          "start_col": 12,
+          "end_line": 9,
+          "end_col": 20
+        }
+      },
+      "notes": "Auto-detected rename: var_5917"
+    },
+    {
+      "ann_id": "A15",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 4,
+        "start_col": 8,
+        "end_line": 4,
+        "end_col": 10
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 7,
+          "start_col": 8,
+          "end_line": 7,
+          "end_col": 16
+        },
+        "L1b": {
+          "start_line": 7,
+          "start_col": 8,
+          "end_line": 7,
+          "end_col": 17
+        },
+        "L2": {
+          "start_line": 17,
+          "start_col": 16,
+          "end_line": 17,
+          "end_col": 18
+        },
+        "L3": {
+          "start_line": 17,
+          "start_col": 16,
+          "end_line": 17,
+          "end_col": 24
+        }
+      },
+      "notes": "Auto-detected rename: var_5917"
+    },
+    {
+      "ann_id": "A16",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 8,
+        "start_col": 7,
+        "end_line": 8,
+        "end_col": 9
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 15,
+          "start_col": 7,
+          "end_line": 15,
+          "end_col": 15
+        },
+        "L1b": {
+          "start_line": 15,
+          "start_col": 7,
+          "end_line": 15,
+          "end_col": 16
+        },
+        "L2": {
+          "start_line": 37,
+          "start_col": 15,
+          "end_line": 37,
+          "end_col": 17
+        },
+        "L3": {
+          "start_line": 37,
+          "start_col": 15,
+          "end_line": 37,
+          "end_col": 23
+        }
+      },
+      "notes": "Auto-detected rename: var_5917"
+    },
+    {
+      "ann_id": "A17",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 4,
+        "end_line": 1,
+        "end_col": 11
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 1,
+          "start_col": 4,
+          "end_line": 1,
+          "end_col": 11
+        },
+        "L1b": {
+          "start_line": 1,
+          "start_col": 4,
+          "end_line": 1,
+          "end_col": 13
+        },
+        "L2": {
+          "start_line": 1,
+          "start_col": 4,
+          "end_line": 1,
+          "end_col": 11
+        },
+        "L3": {
+          "start_line": 1,
+          "start_col": 4,
+          "end_line": 1,
+          "end_col": 11
+        }
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A18",
+      "label": "STATE_MACHINE_FLATTEN",
+      "category": "structural",
+      "span": {
+        "start_line": 2,
+        "start_col": 0,
+        "end_line": 11,
+        "end_col": 19
+      },
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": {
+          "start_line": 3,
+          "start_col": 2,
+          "end_line": 45,
+          "end_col": 27
+        },
+        "L3": {
+          "start_line": 3,
+          "start_col": 4,
+          "end_line": 45,
+          "end_col": 27
+        }
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "LO1",
+      "label": "INTRO_STATE_VAR",
+      "category": "structural",
+      "span": null,
+      "origin_level": "L2",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": {
+          "start_line": 3,
+          "start_col": 4,
+          "end_line": 3,
+          "end_col": 18
+        },
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "LO2",
+      "label": "INTRO_STATE_VAR",
+      "category": "structural",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 3,
+          "start_col": 4,
+          "end_line": 3,
+          "end_col": 18
+        }
+      },
+      "notes": ""
+    }
+  ],
+  "status": "done"
+}

@@ -1,0 +1,77 @@
+{
+  "snippet_id": "Python/31",
+  "language": "Python",
+  "obfuscation_level": "L2",
+  "base_level": "L0",
+  "code": "def myFunct(n):\n\n    state_1395 = 0\n\n    while state_1395 < 3:\n\n        if state_1395 == 0:\n\n            if n < 2:\n\n                return False\n\n            state_1395 += 1\n\n        if state_1395 == 1:\n\n            for k in range(2, n - 1):\n\n                if n % k == 0:\n\n                    return False\n\n            state_1395 += 1\n\n        if state_1395 == 2:\n\n            return True\n\n            state_1395 += 1",
+  "stable_units": [
+    {
+      "unit_id": "U_ROOT",
+      "kind": "function",
+      "description": "Main function/snippet container",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 29,
+        "end_col": 27
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "ann_id": "A1",
+      "label": "STATE_MACHINE_FLATTEN",
+      "category": "structural",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 29,
+        "end_col": 26
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 1,
+          "start_col": 0,
+          "end_line": 13,
+          "end_col": 15
+        }
+      }
+    },
+    {
+      "ann_id": "A2",
+      "label": "INTRO_STATE_VAR",
+      "category": "structural",
+      "span": {
+        "start_line": 3,
+        "start_col": 4,
+        "end_line": 3,
+        "end_col": 18
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A_M_M1m",
+      "label": "STATE_MACHINE_FLATTEN",
+      "category": "structural",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 29,
+        "end_col": 26
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 1,
+          "start_col": 0,
+          "end_line": 13,
+          "end_col": 15
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M1m"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.vscode/
+.idea/
+
+# Experiment results (large, generated)
+results/
+
+# Large datasets — keep only the two core ones
+data/paper_sets/tasks_full*.json
+data/paper_sets/tasks_subset_400*.json
+data/paper_sets/tasks_unified_500.json
+data/paper_sets/leetcodedataset_io_examples.json
+
+# Logs and run artifacts
+*.log
+logs/
+tmux_*.log
+
+# Temporary files
+tmp/
+temp_*
+
+# Generated reports and aggregates (re-created by pipeline)
+*.html
+aggregate_performance.csv
+aggregate_performance.md
+spearman_master_catalog.csv
+timeout_report.csv
+
+# Environment / pip artifacts
+=*
+deps_install.log
+torch_*.log

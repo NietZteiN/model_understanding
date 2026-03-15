@@ -1,0 +1,340 @@
+{
+  "snippet_id": "JavaScript/63",
+  "language": "javascript",
+  "obfuscation_level": "L3",
+  "base_level": "L0",
+  "code": "const fibfib = a => {\n    const b = {\n        'uepoi': function (c, d) {\n            return c == d;\n        },\n        'wYntc': function (c, d) {\n            return c == d;\n        },\n        'caGaC': function (c, d) {\n            return c + d;\n        },\n        'AFHst': function (c, d) {\n            return c(d);\n        },\n        'dkFWW': function (c, d) {\n            return c(d);\n        },\n        'llAIO': function (c, d) {\n            return c - d;\n        }\n    };\n    if (b['uepoi'](a, 0x0) || b['uepoi'](a, 0x1))\n        return 0x0;\n    if (b['wYntc'](a, 0x2))\n        return 0x1;\n    return b['caGaC'](b['AFHst'](fibfib, a - 0x1), b['dkFWW'](fibfib, b['llAIO'](a, 0x2))) + b['AFHst'](fibfib, b['llAIO'](a, 0x3));\n};",
+  "stable_units": [
+    {
+      "unit_id": "U1",
+      "kind": "function",
+      "description": "fibfib arrow function",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 27,
+        "end_col": 2
+      }
+    },
+    {
+      "unit_id": "U2",
+      "kind": "parameter",
+      "description": "Parameter (a) \u2014 renamed from (n)",
+      "span": {
+        "start_line": 1,
+        "start_col": 15,
+        "end_line": 1,
+        "end_col": 16
+      }
+    },
+    {
+      "unit_id": "U2b",
+      "kind": "dispatch_table",
+      "description": "b dispatch table \u2014 also renamed from EnHOIf (L2)",
+      "span": {
+        "start_line": 2,
+        "start_col": 4,
+        "end_line": 21,
+        "end_col": 6
+      },
+      "introduced_at": "L2"
+    },
+    {
+      "unit_id": "U3",
+      "kind": "conditional",
+      "description": "Base case: a==0x0 || a==0x1 (via dispatch b['uepoi'])",
+      "span": {
+        "start_line": 22,
+        "start_col": 4,
+        "end_line": 23,
+        "end_col": 19
+      }
+    },
+    {
+      "unit_id": "U4",
+      "kind": "conditional",
+      "description": "Base case: a==0x2 (via dispatch b['wYntc'])",
+      "span": {
+        "start_line": 24,
+        "start_col": 4,
+        "end_line": 25,
+        "end_col": 19
+      }
+    },
+    {
+      "unit_id": "U5",
+      "kind": "return",
+      "description": "Recursive return (dispatch + renamed vars)",
+      "span": {
+        "start_line": 26,
+        "start_col": 4,
+        "end_line": 26,
+        "end_col": 119
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "ann_id": "A1",
+      "label": "RENAME",
+      "category": "rename",
+      "unit_id": "U2",
+      "span": {
+        "start_line": 1,
+        "start_col": 15,
+        "end_line": 1,
+        "end_col": 16
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 2,
+          "start_col": 17,
+          "end_line": 2,
+          "end_col": 18
+        }
+      },
+      "notes": "n \u2192 a (combines L1 rename with L2 structure)"
+    },
+    {
+      "ann_id": "A2",
+      "label": "DISPATCH_TABLE",
+      "category": "structural",
+      "unit_id": "U2b",
+      "span": {
+        "start_line": 2,
+        "start_col": 4,
+        "end_line": 21,
+        "end_col": 6
+      },
+      "notes": "6-method object b (shorter than L2's EnHOIf): == (uepoi, wYntc), + (caGaC), call (AFHst, dkFWW), - (llAIO). Dispatch table variable itself is opaque-renamed b"
+    },
+    {
+      "ann_id": "A3",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "unit_id": "U3",
+      "span": {
+        "start_line": 22,
+        "start_col": 8,
+        "end_line": 22,
+        "end_col": 32
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 6,
+          "end_line": 3,
+          "end_col": 12
+        }
+      },
+      "notes": "n == 0 \u2192 b['uepoi'](a, 0x0) \u2014 reuses same key for both comparisons"
+    },
+    {
+      "ann_id": "A4",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "unit_id": "U3",
+      "span": {
+        "start_line": 22,
+        "start_col": 36,
+        "end_line": 22,
+        "end_col": 57
+      },
+      "notes": "n == 1 \u2192 b['uepoi'](a, 0x1) \u2014 same dispatch key reused (vs L2 which used two different keys)"
+    },
+    {
+      "ann_id": "A5",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "unit_id": "U5",
+      "span": {
+        "start_line": 26,
+        "start_col": 11,
+        "end_line": 26,
+        "end_col": 119
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 9,
+          "end_line": 7,
+          "end_col": 56
+        }
+      },
+      "notes": "Recursive expression fully dispatched: b['caGaC'](b['AFHst'](fibfib, a-0x1), b['dkFWW'](fibfib, b['llAIO'](a,0x2))) + b['AFHst'](fibfib, b['llAIO'](a,0x3))"
+    },
+    {
+      "ann_id": "A6",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "unit_id": "U3",
+      "span": {
+        "start_line": 22,
+        "start_col": 28,
+        "end_line": 22,
+        "end_col": 31
+      },
+      "notes": "0 \u2192 0x0"
+    },
+    {
+      "ann_id": "A7",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "unit_id": "U3",
+      "span": {
+        "start_line": 22,
+        "start_col": 53,
+        "end_line": 22,
+        "end_col": 56
+      },
+      "notes": "1 \u2192 0x1"
+    },
+    {
+      "ann_id": "A8",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "unit_id": "U3",
+      "span": {
+        "start_line": 23,
+        "start_col": 15,
+        "end_line": 23,
+        "end_col": 18
+      },
+      "notes": "0 \u2192 0x0 (return value)"
+    },
+    {
+      "ann_id": "A9",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "unit_id": "U4",
+      "span": {
+        "start_line": 24,
+        "start_col": 28,
+        "end_line": 24,
+        "end_col": 31
+      },
+      "notes": "2 \u2192 0x2"
+    },
+    {
+      "ann_id": "A10",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "unit_id": "U4",
+      "span": {
+        "start_line": 25,
+        "start_col": 15,
+        "end_line": 25,
+        "end_col": 18
+      },
+      "notes": "1 \u2192 0x1 (return value)"
+    },
+    {
+      "ann_id": "A11",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "unit_id": "U5",
+      "span": {
+        "start_line": 26,
+        "start_col": 47,
+        "end_line": 26,
+        "end_col": 50
+      },
+      "notes": "1 \u2192 0x1 in (a - 0x1)"
+    },
+    {
+      "ann_id": "A12",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "unit_id": "U5",
+      "span": {
+        "start_line": 26,
+        "start_col": 88,
+        "end_line": 26,
+        "end_col": 91
+      },
+      "notes": "2 \u2192 0x2 in b['llAIO'](a, 0x2)"
+    },
+    {
+      "ann_id": "A13",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "unit_id": "U5",
+      "span": {
+        "start_line": 26,
+        "start_col": 115,
+        "end_line": 26,
+        "end_col": 118
+      },
+      "notes": "3 \u2192 0x3 in b['llAIO'](a, 0x3)"
+    },
+    {
+      "ann_id": "A_M_M1mm",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 15,
+        "end_line": 1,
+        "end_col": 16
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 2,
+          "start_col": 17,
+          "end_line": 2,
+          "end_col": 18
+        }
+      },
+      "notes": "n \u2192 a (combines L1 rename with L2 structure)",
+      "mirror_of": "L0:A_M1mm"
+    },
+    {
+      "ann_id": "A_M_M3mm",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 22,
+        "start_col": 8,
+        "end_line": 22,
+        "end_col": 32
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 6,
+          "end_line": 3,
+          "end_col": 12
+        }
+      },
+      "notes": "n == 0 \u2192 b['uepoi'](a, 0x0) \u2014 reuses same key for both comparisons",
+      "mirror_of": "L0:A_M3mm"
+    },
+    {
+      "ann_id": "A_M_M5m",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 26,
+        "start_col": 11,
+        "end_line": 26,
+        "end_col": 119
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 9,
+          "end_line": 7,
+          "end_col": 56
+        }
+      },
+      "notes": "Recursive expression fully dispatched: b['caGaC'](b['AFHst'](fibfib, a-0x1), b['dkFWW'](fibfib, b['llAIO'](a,0x2))) + b['AFHst'](fibfib, b['llAIO'](a,0x3))",
+      "mirror_of": "L0:A_M5m"
+    }
+  ]
+}

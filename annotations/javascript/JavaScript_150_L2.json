@@ -1,0 +1,254 @@
+{
+  "snippet_id": "JavaScript/150",
+  "language": "javascript",
+  "obfuscation_level": "L2",
+  "base_level": "L0",
+  "code": "const xOrY = (n, x, y) => {\n    const qRnEwn = {\n        'ClTMp': function (x, y) {\n            return x == y;\n        },\n        'uNyLc': function (x, y) {\n            return x <= y;\n        },\n        'uxmek': function (x, y) {\n            return x * y;\n        },\n        'ZKRfs': function (x, y) {\n            return x == y;\n        }\n    };\n    let len = n;\n    if (qRnEwn['ClTMp'](len, 0x1) || len == 0x0)\n        return y;\n    for (let i = 0x2; qRnEwn['uNyLc'](qRnEwn['uxmek'](i, i), len); i++) {\n        if (qRnEwn['ZKRfs'](len % i, 0x0))\n            return y;\n    }\n    return x;\n};",
+  "stable_units": [
+    {
+      "unit_id": "U_ROOT",
+      "kind": "function",
+      "description": "Main function/snippet container",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 24,
+        "end_col": 2
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "ann_id": "A1",
+      "label": "DISPATCH_TABLE",
+      "category": "structural",
+      "span": {
+        "start_line": 2,
+        "start_col": 4,
+        "end_line": 15,
+        "end_col": 6
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A2",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": {
+        "start_line": 17,
+        "start_col": 29,
+        "end_line": 17,
+        "end_col": 32
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A3",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": {
+        "start_line": 17,
+        "start_col": 44,
+        "end_line": 17,
+        "end_col": 47
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A4",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": {
+        "start_line": 19,
+        "start_col": 17,
+        "end_line": 19,
+        "end_col": 20
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A5",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 17,
+        "start_col": 8,
+        "end_line": 17,
+        "end_col": 33
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 4,
+          "start_col": 6,
+          "end_line": 4,
+          "end_col": 14
+        }
+      }
+    },
+    {
+      "ann_id": "A6",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 19,
+        "start_col": 37,
+        "end_line": 19,
+        "end_col": 59
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 5,
+          "start_col": 18,
+          "end_line": 5,
+          "end_col": 23
+        }
+      }
+    },
+    {
+      "ann_id": "A7",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 19,
+        "start_col": 22,
+        "end_line": 19,
+        "end_col": 65
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 5,
+          "start_col": 17,
+          "end_line": 5,
+          "end_col": 30
+        }
+      }
+    },
+    {
+      "ann_id": "A8",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": {
+        "start_line": 20,
+        "start_col": 37,
+        "end_line": 20,
+        "end_col": 40
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A9",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 20,
+        "start_col": 12,
+        "end_line": 20,
+        "end_col": 41
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 6,
+          "start_col": 8,
+          "end_line": 6,
+          "end_col": 20
+        }
+      }
+    },
+    {
+      "ann_id": "A_M_M5mm",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 17,
+        "start_col": 8,
+        "end_line": 17,
+        "end_col": 33
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 4,
+          "start_col": 6,
+          "end_line": 4,
+          "end_col": 14
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M5mm"
+    },
+    {
+      "ann_id": "A_M_M6mm",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 19,
+        "start_col": 37,
+        "end_line": 19,
+        "end_col": 59
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 5,
+          "start_col": 18,
+          "end_line": 5,
+          "end_col": 23
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M6mm"
+    },
+    {
+      "ann_id": "A_M_M7mm",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 19,
+        "start_col": 22,
+        "end_line": 19,
+        "end_col": 65
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 5,
+          "start_col": 17,
+          "end_line": 5,
+          "end_col": 30
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M7mm"
+    },
+    {
+      "ann_id": "A_M_M9mm",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 20,
+        "start_col": 12,
+        "end_line": 20,
+        "end_col": 41
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 6,
+          "start_col": 8,
+          "end_line": 6,
+          "end_col": 20
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M9mm"
+    }
+  ]
+}

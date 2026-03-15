@@ -1,0 +1,26 @@
+<system_instructions>
+You are executing code mentally. You MUST strictly adhere to the requested XML format.
+Ensure all outputs are properly enclosed within the appropriate tags.
+DO NOT deviate from the format shown in the example.
+</system_instructions>
+
+<code>
+{code}
+</code>
+
+<input>{input}</input>
+
+What does this code output? Respond with ONLY the output value.
+Do NOT show any reasoning, explanation, or step-by-step work.
+Provide your answer inside <final_answer></final_answer> tags.
+
+<example>
+<code>
+def add(a, b):
+    return a + b
+</code>
+
+<input>add(3, 5)</input>
+
+<final_answer>8</final_answer>
+</example>

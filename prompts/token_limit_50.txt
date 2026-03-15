@@ -1,0 +1,27 @@
+<system_instructions>
+You are executing code mentally. You MUST strictly adhere to the requested XML format.
+Ensure all outputs are properly enclosed within the appropriate tags.
+DO NOT deviate from the format shown in the example.
+</system_instructions>
+
+Solve this code problem. You have a STRICT limit of 50 tokens for your entire response.
+Respond as briefly as possible.
+
+<code>
+{code}
+</code>
+
+<input>{input}</input>
+
+You MUST provide your final output inside <final_answer></final_answer> tags.
+
+<example>
+<code>
+def add(a, b):
+    return a + b
+</code>
+
+<input>add(3, 5)</input>
+
+<final_answer>8</final_answer>
+</example>

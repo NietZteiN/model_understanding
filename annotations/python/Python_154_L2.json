@@ -1,0 +1,34 @@
+{
+  "snippet_id": "Python/154",
+  "language": "Python",
+  "obfuscation_level": "L2",
+  "base_level": "L0",
+  "code": "def myFunct(a, b):\n\n    state_4347 = 0\n\n    while state_4347 < 4:\n\n        if state_4347 == 0:\n\n            l = len(b)\n\n            state_4347 += 1\n\n        if state_4347 == 1:\n\n            pat = b + b\n\n            state_4347 += 1\n\n        if state_4347 == 2:\n\n            for i in range(len(a) - l + 1):\n\n                for j in range(l + 1):\n\n                    if a[i:i + l] == pat[j:j + l]:\n\n                        return True\n\n            state_4347 += 1\n\n        if state_4347 == 3:\n\n            return False\n\n            state_4347 += 1",
+  "stable_units": [
+    {
+      "unit_id": "U_ROOT",
+      "kind": "function",
+      "description": "Main function/snippet container",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 35,
+        "end_col": 27
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "ann_id": "A1",
+      "label": "INTRO_STATE_VAR",
+      "category": "structural",
+      "span": {
+        "start_line": 3,
+        "start_col": 4,
+        "end_line": 3,
+        "end_col": 18
+      },
+      "notes": ""
+    }
+  ]
+}

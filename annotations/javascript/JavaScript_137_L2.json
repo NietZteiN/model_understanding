@@ -1,0 +1,421 @@
+{
+  "snippet_id": "JavaScript/137",
+  "language": "javascript",
+  "obfuscation_level": "L2",
+  "base_level": "L0",
+  "code": "const compareOne = (a, b) => {\n    const htnlnm = {\n        'TOMSR': function (callee, param1) {\n            return callee(param1);\n        },\n        'rdqLO': function (x, y) {\n            return x == y;\n        },\n        'yQaQR': 'string',\n        'MVcMQ': function (x, y) {\n            return x > y;\n        },\n        'psQKq': function (x, y) {\n            return x < y;\n        }\n    };\n    let aa = htnlnm['TOMSR'](Number, a);\n    htnlnm['rdqLO'](typeof a, htnlnm['yQaQR']) && (aa = htnlnm['TOMSR'](Number, a['replace'](',', '.')));\n    let bb = Number(b);\n    typeof b == 'string' && (bb = Number(b['replace'](',', '.')));\n    if (htnlnm['MVcMQ'](aa, bb))\n        return a;\n    if (htnlnm['psQKq'](aa, bb))\n        return b;\n    return null;\n};",
+  "stable_units": [
+    {
+      "unit_id": "U_ROOT",
+      "kind": "function",
+      "description": "Main function/snippet container",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 26,
+        "end_col": 2
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "ann_id": "A1",
+      "label": "DISPATCH_TABLE",
+      "category": "structural",
+      "span": {
+        "start_line": 2,
+        "start_col": 4,
+        "end_line": 16,
+        "end_col": 6
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A2",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 17,
+        "start_col": 13,
+        "end_line": 17,
+        "end_col": 39
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 6,
+          "end_line": 3,
+          "end_col": 20
+        }
+      }
+    },
+    {
+      "ann_id": "A3",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 23,
+        "start_col": 8,
+        "end_line": 23,
+        "end_col": 31
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 8,
+          "start_col": 6,
+          "end_line": 8,
+          "end_col": 13
+        }
+      }
+    },
+    {
+      "ann_id": "A4",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 21,
+        "start_col": 8,
+        "end_line": 21,
+        "end_col": 31
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 6,
+          "end_line": 7,
+          "end_col": 13
+        }
+      }
+    },
+    {
+      "ann_id": "A5",
+      "label": "PROP_ACCESS_BRACKET",
+      "category": "structural",
+      "span": {
+        "start_line": 20,
+        "start_col": 41,
+        "end_line": 20,
+        "end_col": 63
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 6,
+          "start_col": 42,
+          "end_line": 6,
+          "end_col": 61
+        }
+      }
+    },
+    {
+      "ann_id": "A6",
+      "label": "IF_TO_LOGICAL_AND",
+      "category": "structural",
+      "span": {
+        "start_line": 20,
+        "start_col": 4,
+        "end_line": 20,
+        "end_col": 66
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 6,
+          "start_col": 2,
+          "end_line": 6,
+          "end_col": 64
+        }
+      }
+    },
+    {
+      "ann_id": "A7",
+      "label": "PROP_ACCESS_BRACKET",
+      "category": "structural",
+      "span": {
+        "start_line": 18,
+        "start_col": 80,
+        "end_line": 18,
+        "end_col": 102
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 4,
+          "start_col": 42,
+          "end_line": 4,
+          "end_col": 61
+        }
+      }
+    },
+    {
+      "ann_id": "A8",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 18,
+        "start_col": 51,
+        "end_line": 18,
+        "end_col": 102
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 4,
+          "start_col": 30,
+          "end_line": 4,
+          "end_col": 61
+        }
+      }
+    },
+    {
+      "ann_id": "A9",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 18,
+        "start_col": 30,
+        "end_line": 18,
+        "end_col": 45
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 6,
+          "start_col": 18,
+          "end_line": 6,
+          "end_col": 26
+        }
+      }
+    },
+    {
+      "ann_id": "A10",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 18,
+        "start_col": 4,
+        "end_line": 18,
+        "end_col": 46
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 4,
+          "start_col": 6,
+          "end_line": 4,
+          "end_col": 26
+        }
+      }
+    },
+    {
+      "ann_id": "A_M_M2mm",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 17,
+        "start_col": 13,
+        "end_line": 17,
+        "end_col": 39
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 6,
+          "end_line": 3,
+          "end_col": 20
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M2mm"
+    },
+    {
+      "ann_id": "A_M_M3mm",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 23,
+        "start_col": 8,
+        "end_line": 23,
+        "end_col": 31
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 8,
+          "start_col": 6,
+          "end_line": 8,
+          "end_col": 13
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M3mm"
+    },
+    {
+      "ann_id": "A_M_M4m",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 21,
+        "start_col": 8,
+        "end_line": 21,
+        "end_col": 31
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 6,
+          "end_line": 7,
+          "end_col": 13
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M4m"
+    },
+    {
+      "ann_id": "A_M_M5mm",
+      "label": "PROP_ACCESS_BRACKET",
+      "category": "structural",
+      "span": {
+        "start_line": 20,
+        "start_col": 41,
+        "end_line": 20,
+        "end_col": 63
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 6,
+          "start_col": 42,
+          "end_line": 6,
+          "end_col": 61
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M5mm"
+    },
+    {
+      "ann_id": "A_M_M6mm",
+      "label": "IF_TO_LOGICAL_AND",
+      "category": "structural",
+      "span": {
+        "start_line": 20,
+        "start_col": 4,
+        "end_line": 20,
+        "end_col": 66
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 6,
+          "start_col": 2,
+          "end_line": 6,
+          "end_col": 64
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M6mm"
+    },
+    {
+      "ann_id": "A_M_M7mm",
+      "label": "PROP_ACCESS_BRACKET",
+      "category": "structural",
+      "span": {
+        "start_line": 18,
+        "start_col": 80,
+        "end_line": 18,
+        "end_col": 102
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 4,
+          "start_col": 42,
+          "end_line": 4,
+          "end_col": 61
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M7mm"
+    },
+    {
+      "ann_id": "A_M_M8mm",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 18,
+        "start_col": 51,
+        "end_line": 18,
+        "end_col": 102
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 4,
+          "start_col": 30,
+          "end_line": 4,
+          "end_col": 61
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M8mm"
+    },
+    {
+      "ann_id": "A_M_M9mm",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 18,
+        "start_col": 30,
+        "end_line": 18,
+        "end_col": 45
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 6,
+          "start_col": 18,
+          "end_line": 6,
+          "end_col": 26
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M9mm"
+    },
+    {
+      "ann_id": "A_M_M10mm",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 18,
+        "start_col": 4,
+        "end_line": 18,
+        "end_col": 46
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 4,
+          "start_col": 6,
+          "end_line": 4,
+          "end_col": 26
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M10mm"
+    }
+  ]
+}

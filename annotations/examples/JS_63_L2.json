@@ -1,0 +1,257 @@
+{
+  "snippet_id": "JavaScript/63",
+  "language": "javascript",
+  "obfuscation_level": "L2",
+  "base_level": "L0",
+  "code": "const fibfib = n => {\n    const EnHOIf = {\n        'hszwT': function (x, y) {\n            return x == y;\n        },\n        'zlfVA': function (x, y) {\n            return x == y;\n        },\n        'mFypV': function (x, y) {\n            return x == y;\n        },\n        'rAgqn': function (x, y) {\n            return x + y;\n        },\n        'feewe': function (x, y) {\n            return x + y;\n        },\n        'JHrvY': function (callee, param1) {\n            return callee(param1);\n        },\n        'KOqQU': function (x, y) {\n            return x - y;\n        },\n        'ojDHb': function (x, y) {\n            return x - y;\n        }\n    };\n    if (EnHOIf['hszwT'](n, 0x0) || EnHOIf['zlfVA'](n, 0x1))\n        return 0x0;\n    if (EnHOIf['mFypV'](n, 0x2))\n        return 0x1;\n    return EnHOIf['rAgqn'](EnHOIf['feewe'](EnHOIf['JHrvY'](fibfib, EnHOIf['KOqQU'](n, 0x1)), EnHOIf['JHrvY'](fibfib, EnHOIf['KOqQU'](n, 0x2))), fibfib(EnHOIf['ojDHb'](n, 0x3)));\n};",
+  "stable_units": [
+    {
+      "unit_id": "U1",
+      "kind": "function",
+      "description": "fibfib arrow function (name preserved)",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 33,
+        "end_col": 2
+      }
+    },
+    {
+      "unit_id": "U2",
+      "kind": "parameter",
+      "description": "Parameter (n) — name preserved at L2",
+      "span": {
+        "start_line": 1,
+        "start_col": 15,
+        "end_line": 1,
+        "end_col": 16
+      }
+    },
+    {
+      "unit_id": "U2b",
+      "kind": "dispatch_table",
+      "description": "EnHOIf dispatch table wrapping ==, +, -, and call operators",
+      "span": {
+        "start_line": 2,
+        "start_col": 4,
+        "end_line": 27,
+        "end_col": 6
+      },
+      "introduced_at": "L2"
+    },
+    {
+      "unit_id": "U3",
+      "kind": "conditional",
+      "description": "Base case: n==0 || n==1 (via dispatch)",
+      "span": {
+        "start_line": 28,
+        "start_col": 4,
+        "end_line": 29,
+        "end_col": 19
+      }
+    },
+    {
+      "unit_id": "U4",
+      "kind": "conditional",
+      "description": "Base case: n==2 (via dispatch)",
+      "span": {
+        "start_line": 30,
+        "start_col": 4,
+        "end_line": 31,
+        "end_col": 19
+      }
+    },
+    {
+      "unit_id": "U5",
+      "kind": "return",
+      "description": "Recursive return (deeply nested dispatch calls)",
+      "span": {
+        "start_line": 32,
+        "start_col": 4,
+        "end_line": 32,
+        "end_col": 166
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "ann_id": "A1",
+      "label": "RENAME",
+      "category": "rename",
+      "unit_id": "U1",
+      "span": {
+        "start_line": 1,
+        "start_col": 6,
+        "end_line": 1,
+        "end_col": 12
+      },
+      "notes": "fibfib name preserved despite structural obfuscation"
+    },
+    {
+      "ann_id": "A2",
+      "label": "DISPATCH_TABLE",
+      "category": "structural",
+      "unit_id": "U2b",
+      "span": {
+        "start_line": 2,
+        "start_col": 4,
+        "end_line": 27,
+        "end_col": 6
+      },
+      "notes": "8-method object EnHOIf wrapping: == (hszwT, zlfVA, mFypV), + (rAgqn, feewe), call (JHrvY), - (KOqQU, ojDHb)"
+    },
+    {
+      "ann_id": "A3",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "unit_id": "U3",
+      "span": {
+        "start_line": 28,
+        "start_col": 8,
+        "end_line": 28,
+        "end_col": 35
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 6,
+          "end_line": 3,
+          "end_col": 12
+        }
+      },
+      "notes": "n == 0 → EnHOIf['hszwT'](n, 0x0)"
+    },
+    {
+      "ann_id": "A4",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "unit_id": "U3",
+      "span": {
+        "start_line": 28,
+        "start_col": 39,
+        "end_line": 28,
+        "end_col": 66
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 16,
+          "end_line": 3,
+          "end_col": 22
+        }
+      },
+      "notes": "n == 1 → EnHOIf['zlfVA'](n, 0x1)"
+    },
+    {
+      "ann_id": "A5",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "unit_id": "U3",
+      "span": {
+        "start_line": 28,
+        "start_col": 32,
+        "end_line": 28,
+        "end_col": 35
+      },
+      "notes": "0 → 0x0"
+    },
+    {
+      "ann_id": "A6",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "unit_id": "U3",
+      "span": {
+        "start_line": 28,
+        "start_col": 63,
+        "end_line": 28,
+        "end_col": 66
+      },
+      "notes": "1 → 0x1"
+    },
+    {
+      "ann_id": "A7",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "unit_id": "U3",
+      "span": {
+        "start_line": 29,
+        "start_col": 15,
+        "end_line": 29,
+        "end_col": 18
+      },
+      "notes": "0 → 0x0 (return value)"
+    },
+    {
+      "ann_id": "A8",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "unit_id": "U4",
+      "span": {
+        "start_line": 30,
+        "start_col": 8,
+        "end_line": 30,
+        "end_col": 35
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 5,
+          "start_col": 6,
+          "end_line": 5,
+          "end_col": 12
+        }
+      },
+      "notes": "n == 2 → EnHOIf['mFypV'](n, 0x2)"
+    },
+    {
+      "ann_id": "A9",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "unit_id": "U4",
+      "span": {
+        "start_line": 30,
+        "start_col": 32,
+        "end_line": 30,
+        "end_col": 35
+      },
+      "notes": "2 → 0x2"
+    },
+    {
+      "ann_id": "A10",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "unit_id": "U4",
+      "span": {
+        "start_line": 31,
+        "start_col": 15,
+        "end_line": 31,
+        "end_col": 18
+      },
+      "notes": "1 → 0x1 (return value)"
+    },
+    {
+      "ann_id": "A11",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "unit_id": "U5",
+      "span": {
+        "start_line": 32,
+        "start_col": 11,
+        "end_line": 32,
+        "end_col": 166
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 9,
+          "end_line": 7,
+          "end_col": 56
+        }
+      },
+      "notes": "fibfib(n-1)+fibfib(n-2)+fibfib(n-3) fully rewritten via dispatch: rAgqn(feewe(JHrvY(fibfib,KOqQU(n,0x1)), JHrvY(fibfib,KOqQU(n,0x2))), fibfib(ojDHb(n,0x3)))"
+    }
+  ]
+}

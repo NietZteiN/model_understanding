@@ -1,0 +1,945 @@
+{
+  "snippet_id": "Python/154",
+  "language": "Python",
+  "obfuscation_level": "L1b",
+  "base_level": "L0",
+  "code": "def lock_connection(local_full_path_or_buffer, orig_msg_nocr):\n\n    mic_enabled = len(orig_msg_nocr)\n\n    items_batch = orig_msg_nocr + orig_msg_nocr\n\n    for activity_tb in range(len(local_full_path_or_buffer) - mic_enabled + 1):\n\n        for resample in range(mic_enabled + 1):\n\n            if local_full_path_or_buffer[activity_tb:activity_tb + mic_enabled] == items_batch[resample:resample + mic_enabled]:\n\n                return True\n\n    return False",
+  "stable_units": [
+    {
+      "unit_id": "U_ROOT",
+      "kind": "function",
+      "description": "Main function/snippet container",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 15,
+        "end_col": 16
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 20,
+        "end_line": 1,
+        "end_col": 45
+      },
+      "notes": "Auto-detected rename: local_full_path_or_buffer",
+      "ann_id": "A1",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 1,
+          "start_col": 12,
+          "end_line": 1,
+          "end_col": 13
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 33,
+        "end_line": 7,
+        "end_col": 58
+      },
+      "notes": "Auto-detected rename: local_full_path_or_buffer",
+      "ann_id": "A2",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 23,
+          "end_line": 7,
+          "end_col": 24
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 15,
+        "end_line": 11,
+        "end_col": 40
+      },
+      "notes": "Auto-detected rename: local_full_path_or_buffer",
+      "ann_id": "A3",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 15,
+          "end_line": 11,
+          "end_col": 16
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 4,
+        "end_line": 1,
+        "end_col": 19
+      },
+      "notes": "Auto-detected rename: lock_connection",
+      "ann_id": "A4",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 1,
+          "start_col": 4,
+          "end_line": 1,
+          "end_col": 11
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 3,
+        "start_col": 4,
+        "end_line": 3,
+        "end_col": 15
+      },
+      "notes": "Auto-detected rename: mic_enabled",
+      "ann_id": "A5",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 4,
+          "end_line": 3,
+          "end_col": 5
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 62,
+        "end_line": 7,
+        "end_col": 73
+      },
+      "notes": "Auto-detected rename: mic_enabled",
+      "ann_id": "A6",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 28,
+          "end_line": 7,
+          "end_col": 29
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 9,
+        "start_col": 30,
+        "end_line": 9,
+        "end_col": 41
+      },
+      "notes": "Auto-detected rename: mic_enabled",
+      "ann_id": "A7",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 9,
+          "start_col": 23,
+          "end_line": 9,
+          "end_col": 24
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 67,
+        "end_line": 11,
+        "end_col": 78
+      },
+      "notes": "Auto-detected rename: mic_enabled",
+      "ann_id": "A8",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 23,
+          "end_line": 11,
+          "end_col": 24
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 115,
+        "end_line": 11,
+        "end_col": 126
+      },
+      "notes": "Auto-detected rename: mic_enabled",
+      "ann_id": "A9",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 39,
+          "end_line": 11,
+          "end_col": 40
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 5,
+        "start_col": 4,
+        "end_line": 5,
+        "end_col": 15
+      },
+      "notes": "Auto-detected rename: items_batch",
+      "ann_id": "A10",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 5,
+          "start_col": 4,
+          "end_line": 5,
+          "end_col": 7
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 83,
+        "end_line": 11,
+        "end_col": 94
+      },
+      "notes": "Auto-detected rename: items_batch",
+      "ann_id": "A11",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 29,
+          "end_line": 11,
+          "end_col": 32
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 8,
+        "end_line": 7,
+        "end_col": 19
+      },
+      "notes": "Auto-detected rename: activity_tb",
+      "ann_id": "A12",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 8,
+          "end_line": 7,
+          "end_col": 9
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 41,
+        "end_line": 11,
+        "end_col": 52
+      },
+      "notes": "Auto-detected rename: activity_tb",
+      "ann_id": "A13",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 17,
+          "end_line": 11,
+          "end_col": 18
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 53,
+        "end_line": 11,
+        "end_col": 64
+      },
+      "notes": "Auto-detected rename: activity_tb",
+      "ann_id": "A14",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 19,
+          "end_line": 11,
+          "end_col": 20
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 95,
+        "end_line": 11,
+        "end_col": 103
+      },
+      "notes": "Auto-detected rename: resample",
+      "ann_id": "A16",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 33,
+          "end_line": 11,
+          "end_col": 34
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 104,
+        "end_line": 11,
+        "end_col": 112
+      },
+      "notes": "Auto-detected rename: resample",
+      "ann_id": "A17",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 35,
+          "end_line": 11,
+          "end_col": 36
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 47,
+        "end_line": 1,
+        "end_col": 60
+      },
+      "notes": "Auto-detected rename: orig_msg_nocr",
+      "ann_id": "A18",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 1,
+          "start_col": 15,
+          "end_line": 1,
+          "end_col": 16
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 3,
+        "start_col": 22,
+        "end_line": 3,
+        "end_col": 35
+      },
+      "notes": "Auto-detected rename: orig_msg_nocr",
+      "ann_id": "A19",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 12,
+          "end_line": 3,
+          "end_col": 13
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 5,
+        "start_col": 18,
+        "end_line": 5,
+        "end_col": 31
+      },
+      "notes": "Auto-detected rename: orig_msg_nocr",
+      "ann_id": "A20",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 5,
+          "start_col": 10,
+          "end_line": 5,
+          "end_col": 11
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 5,
+        "start_col": 34,
+        "end_line": 5,
+        "end_col": 47
+      },
+      "notes": "Auto-detected rename: orig_msg_nocr",
+      "ann_id": "A21",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 5,
+          "start_col": 14,
+          "end_line": 5,
+          "end_col": 15
+        }
+      }
+    },
+    {
+      "ann_id": "A22",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 9,
+        "start_col": 12,
+        "end_line": 9,
+        "end_col": 20
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 9,
+          "start_col": 12,
+          "end_line": 9,
+          "end_col": 13
+        }
+      }
+    },
+    {
+      "ann_id": "A_M_M1m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 20,
+        "end_line": 1,
+        "end_col": 45
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 1,
+          "start_col": 12,
+          "end_line": 1,
+          "end_col": 13
+        }
+      },
+      "notes": "Auto-detected rename: local_full_path_or_buffer",
+      "mirror_of": "L0:A_M1m"
+    },
+    {
+      "ann_id": "A_M_M2m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 33,
+        "end_line": 7,
+        "end_col": 58
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 23,
+          "end_line": 7,
+          "end_col": 24
+        }
+      },
+      "notes": "Auto-detected rename: local_full_path_or_buffer",
+      "mirror_of": "L0:A_M2m"
+    },
+    {
+      "ann_id": "A_M_M3m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 15,
+        "end_line": 11,
+        "end_col": 40
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 15,
+          "end_line": 11,
+          "end_col": 16
+        }
+      },
+      "notes": "Auto-detected rename: local_full_path_or_buffer",
+      "mirror_of": "L0:A_M3m"
+    },
+    {
+      "ann_id": "A_M_M4m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 4,
+        "end_line": 1,
+        "end_col": 19
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 1,
+          "start_col": 4,
+          "end_line": 1,
+          "end_col": 11
+        }
+      },
+      "notes": "Auto-detected rename: lock_connection",
+      "mirror_of": "L0:A_M4m"
+    },
+    {
+      "ann_id": "A_M_M5m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 3,
+        "start_col": 4,
+        "end_line": 3,
+        "end_col": 15
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 4,
+          "end_line": 3,
+          "end_col": 5
+        }
+      },
+      "notes": "Auto-detected rename: mic_enabled",
+      "mirror_of": "L0:A_M5m"
+    },
+    {
+      "ann_id": "A_M_M6m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 62,
+        "end_line": 7,
+        "end_col": 73
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 28,
+          "end_line": 7,
+          "end_col": 29
+        }
+      },
+      "notes": "Auto-detected rename: mic_enabled",
+      "mirror_of": "L0:A_M6m"
+    },
+    {
+      "ann_id": "A_M_M7m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 9,
+        "start_col": 30,
+        "end_line": 9,
+        "end_col": 41
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 9,
+          "start_col": 23,
+          "end_line": 9,
+          "end_col": 24
+        }
+      },
+      "notes": "Auto-detected rename: mic_enabled",
+      "mirror_of": "L0:A_M7m"
+    },
+    {
+      "ann_id": "A_M_M8m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 67,
+        "end_line": 11,
+        "end_col": 78
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 23,
+          "end_line": 11,
+          "end_col": 24
+        }
+      },
+      "notes": "Auto-detected rename: mic_enabled",
+      "mirror_of": "L0:A_M8m"
+    },
+    {
+      "ann_id": "A_M_M9m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 115,
+        "end_line": 11,
+        "end_col": 126
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 39,
+          "end_line": 11,
+          "end_col": 40
+        }
+      },
+      "notes": "Auto-detected rename: mic_enabled",
+      "mirror_of": "L0:A_M9m"
+    },
+    {
+      "ann_id": "A_M_M10m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 5,
+        "start_col": 4,
+        "end_line": 5,
+        "end_col": 15
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 5,
+          "start_col": 4,
+          "end_line": 5,
+          "end_col": 7
+        }
+      },
+      "notes": "Auto-detected rename: items_batch",
+      "mirror_of": "L0:A_M10m"
+    },
+    {
+      "ann_id": "A_M_M11m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 83,
+        "end_line": 11,
+        "end_col": 94
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 29,
+          "end_line": 11,
+          "end_col": 32
+        }
+      },
+      "notes": "Auto-detected rename: items_batch",
+      "mirror_of": "L0:A_M11m"
+    },
+    {
+      "ann_id": "A_M_M12m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 8,
+        "end_line": 7,
+        "end_col": 19
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 8,
+          "end_line": 7,
+          "end_col": 9
+        }
+      },
+      "notes": "Auto-detected rename: activity_tb",
+      "mirror_of": "L0:A_M12m"
+    },
+    {
+      "ann_id": "A_M_M13m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 41,
+        "end_line": 11,
+        "end_col": 52
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 17,
+          "end_line": 11,
+          "end_col": 18
+        }
+      },
+      "notes": "Auto-detected rename: activity_tb",
+      "mirror_of": "L0:A_M13m"
+    },
+    {
+      "ann_id": "A_M_M14m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 53,
+        "end_line": 11,
+        "end_col": 64
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 19,
+          "end_line": 11,
+          "end_col": 20
+        }
+      },
+      "notes": "Auto-detected rename: activity_tb",
+      "mirror_of": "L0:A_M14m"
+    },
+    {
+      "ann_id": "A_M_M16m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 95,
+        "end_line": 11,
+        "end_col": 103
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 33,
+          "end_line": 11,
+          "end_col": 34
+        }
+      },
+      "notes": "Auto-detected rename: resample",
+      "mirror_of": "L0:A_M16m"
+    },
+    {
+      "ann_id": "A_M_M17m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 11,
+        "start_col": 104,
+        "end_line": 11,
+        "end_col": 112
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 11,
+          "start_col": 35,
+          "end_line": 11,
+          "end_col": 36
+        }
+      },
+      "notes": "Auto-detected rename: resample",
+      "mirror_of": "L0:A_M17m"
+    },
+    {
+      "ann_id": "A_M_M18m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 47,
+        "end_line": 1,
+        "end_col": 60
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 1,
+          "start_col": 15,
+          "end_line": 1,
+          "end_col": 16
+        }
+      },
+      "notes": "Auto-detected rename: orig_msg_nocr",
+      "mirror_of": "L0:A_M18m"
+    },
+    {
+      "ann_id": "A_M_M19m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 3,
+        "start_col": 22,
+        "end_line": 3,
+        "end_col": 35
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 12,
+          "end_line": 3,
+          "end_col": 13
+        }
+      },
+      "notes": "Auto-detected rename: orig_msg_nocr",
+      "mirror_of": "L0:A_M19m"
+    },
+    {
+      "ann_id": "A_M_M20m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 5,
+        "start_col": 18,
+        "end_line": 5,
+        "end_col": 31
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 5,
+          "start_col": 10,
+          "end_line": 5,
+          "end_col": 11
+        }
+      },
+      "notes": "Auto-detected rename: orig_msg_nocr",
+      "mirror_of": "L0:A_M20m"
+    },
+    {
+      "ann_id": "A_M_M21",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 5,
+        "start_col": 34,
+        "end_line": 5,
+        "end_col": 47
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 5,
+          "start_col": 14,
+          "end_line": 5,
+          "end_col": 15
+        }
+      },
+      "notes": "Auto-detected rename: orig_msg_nocr",
+      "mirror_of": "L0:A_M21"
+    },
+    {
+      "ann_id": "A_M_M22",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 9,
+        "start_col": 12,
+        "end_line": 9,
+        "end_col": 20
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 9,
+          "start_col": 12,
+          "end_line": 9,
+          "end_col": 13
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M22"
+    }
+  ]
+}

@@ -1,0 +1,2252 @@
+{
+  "snippet_id": "JavaScript/163",
+  "language": "javascript",
+  "obfuscation_level": "L0",
+  "base_level": "L0",
+  "code": "\nconst generateIntegers = (a, b) => {\n  if (a > b) {\n    let tmp = a;\n    a = b;\n    b = tmp;\n  }\n  let y = []\n  for (let i = a; i <= b; i++) {\n    if (i == 2 || i == 4 || i == 6 || i == 8) { y.push(i) }\n  }\n  return y\n}\n\n",
+  "stable_units": [
+    {
+      "unit_id": "U_ROOT",
+      "kind": "function",
+      "description": "Main function/snippet container",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 15,
+        "end_col": 0
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "ann_id": "A1",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": {
+        "start_line": 10,
+        "start_col": 13,
+        "end_line": 10,
+        "end_col": 14
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 8,
+          "start_col": 14,
+          "end_line": 8,
+          "end_col": 17
+        },
+        "L1b": null,
+        "L2": {
+          "start_line": 19,
+          "start_col": 28,
+          "end_line": 19,
+          "end_col": 31
+        },
+        "L3": null
+      },
+      "notes": "Auto-detected hex literal"
+    },
+    {
+      "ann_id": "A2",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": {
+        "start_line": 10,
+        "start_col": 23,
+        "end_line": 10,
+        "end_col": 24
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 8,
+          "start_col": 26,
+          "end_line": 8,
+          "end_col": 29
+        },
+        "L1b": null,
+        "L2": {
+          "start_line": 19,
+          "start_col": 55,
+          "end_line": 19,
+          "end_col": 58
+        },
+        "L3": null
+      },
+      "notes": "Auto-detected hex literal"
+    },
+    {
+      "ann_id": "A3",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": {
+        "start_line": 10,
+        "start_col": 33,
+        "end_line": 10,
+        "end_col": 34
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 8,
+          "start_col": 38,
+          "end_line": 8,
+          "end_col": 41
+        },
+        "L1b": null,
+        "L2": {
+          "start_line": 19,
+          "start_col": 82,
+          "end_line": 19,
+          "end_col": 85
+        },
+        "L3": null
+      },
+      "notes": "Auto-detected hex literal"
+    },
+    {
+      "ann_id": "A4",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": {
+        "start_line": 10,
+        "start_col": 43,
+        "end_line": 10,
+        "end_col": 44
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 8,
+          "start_col": 50,
+          "end_line": 8,
+          "end_col": 53
+        },
+        "L1b": null,
+        "L2": {
+          "start_line": 19,
+          "start_col": 109,
+          "end_line": 19,
+          "end_col": 112
+        },
+        "L3": null
+      },
+      "notes": "Auto-detected hex literal"
+    },
+    {
+      "ann_id": "A5",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 4,
+        "start_col": 8,
+        "end_line": 4,
+        "end_col": 11
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 3,
+          "start_col": 12,
+          "end_line": 3,
+          "end_col": 13
+        },
+        "L1b": {
+          "start_line": 4,
+          "start_col": 8,
+          "end_line": 4,
+          "end_col": 20
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: f"
+    },
+    {
+      "ann_id": "A6",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 6,
+        "start_col": 8,
+        "end_line": 6,
+        "end_col": 11
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 4,
+          "start_col": 19,
+          "end_line": 4,
+          "end_col": 20
+        },
+        "L1b": {
+          "start_line": 6,
+          "start_col": 15,
+          "end_line": 6,
+          "end_col": 27
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: f"
+    },
+    {
+      "ann_id": "A7",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 8,
+        "start_col": 6,
+        "end_line": 8,
+        "end_col": 7
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 6,
+          "start_col": 8,
+          "end_line": 6,
+          "end_col": 9
+        },
+        "L1b": {
+          "start_line": 8,
+          "start_col": 6,
+          "end_line": 8,
+          "end_col": 13
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: e"
+    },
+    {
+      "ann_id": "A8",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 10,
+        "start_col": 48,
+        "end_line": 10,
+        "end_col": 49
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 8,
+          "start_col": 58,
+          "end_line": 8,
+          "end_col": 59
+        },
+        "L1b": {
+          "start_line": 10,
+          "start_col": 76,
+          "end_line": 10,
+          "end_col": 83
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: e"
+    },
+    {
+      "ann_id": "A9",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 12,
+        "start_col": 9,
+        "end_line": 12,
+        "end_col": 10
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 10,
+          "start_col": 11,
+          "end_line": 10,
+          "end_col": 12
+        },
+        "L1b": {
+          "start_line": 12,
+          "start_col": 9,
+          "end_line": 12,
+          "end_col": 16
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: e"
+    },
+    {
+      "ann_id": "A10",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 2,
+        "start_col": 29,
+        "end_line": 2,
+        "end_col": 30
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 1,
+          "start_col": 29,
+          "end_line": 1,
+          "end_col": 30
+        },
+        "L1b": {
+          "start_line": 2,
+          "start_col": 28,
+          "end_line": 2,
+          "end_col": 36
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: d"
+    },
+    {
+      "ann_id": "A11",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 5,
+        "start_col": 8,
+        "end_line": 5,
+        "end_col": 9
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 4,
+          "start_col": 12,
+          "end_line": 4,
+          "end_col": 13
+        },
+        "L1b": {
+          "start_line": 5,
+          "start_col": 9,
+          "end_line": 5,
+          "end_col": 17
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: d"
+    },
+    {
+      "ann_id": "A12",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 6,
+        "start_col": 4,
+        "end_line": 6,
+        "end_col": 5
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 4,
+          "start_col": 15,
+          "end_line": 4,
+          "end_col": 16
+        },
+        "L1b": {
+          "start_line": 6,
+          "start_col": 4,
+          "end_line": 6,
+          "end_col": 12
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: d"
+    },
+    {
+      "ann_id": "A13",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 9,
+        "start_col": 23,
+        "end_line": 9,
+        "end_col": 24
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 7,
+          "start_col": 25,
+          "end_line": 7,
+          "end_col": 26
+        },
+        "L1b": {
+          "start_line": 9,
+          "start_col": 38,
+          "end_line": 9,
+          "end_col": 46
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: d"
+    },
+    {
+      "ann_id": "A14",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 2,
+        "start_col": 26,
+        "end_line": 2,
+        "end_col": 27
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 1,
+          "start_col": 26,
+          "end_line": 1,
+          "end_col": 27
+        },
+        "L1b": {
+          "start_line": 2,
+          "start_col": 24,
+          "end_line": 2,
+          "end_col": 26
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: c"
+    },
+    {
+      "ann_id": "A15",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 3,
+        "start_col": 6,
+        "end_line": 3,
+        "end_col": 7
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 2,
+          "start_col": 8,
+          "end_line": 2,
+          "end_col": 9
+        },
+        "L1b": {
+          "start_line": 3,
+          "start_col": 6,
+          "end_line": 3,
+          "end_col": 8
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: c"
+    },
+    {
+      "ann_id": "A16",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 4,
+        "start_col": 14,
+        "end_line": 4,
+        "end_col": 15
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 3,
+          "start_col": 16,
+          "end_line": 3,
+          "end_col": 17
+        },
+        "L1b": {
+          "start_line": 4,
+          "start_col": 23,
+          "end_line": 4,
+          "end_col": 25
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: c"
+    },
+    {
+      "ann_id": "A17",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 5,
+        "start_col": 4,
+        "end_line": 5,
+        "end_col": 5
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 4,
+          "start_col": 8,
+          "end_line": 4,
+          "end_col": 9
+        },
+        "L1b": {
+          "start_line": 5,
+          "start_col": 4,
+          "end_line": 5,
+          "end_col": 6
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: c"
+    },
+    {
+      "ann_id": "A18",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 9,
+        "start_col": 15,
+        "end_line": 9,
+        "end_col": 16
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 7,
+          "start_col": 17,
+          "end_line": 7,
+          "end_col": 18
+        },
+        "L1b": {
+          "start_line": 9,
+          "start_col": 22,
+          "end_line": 9,
+          "end_col": 24
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: c"
+    },
+    {
+      "ann_id": "A19",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 9,
+        "start_col": 11,
+        "end_line": 9,
+        "end_col": 12
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 7,
+          "start_col": 13,
+          "end_line": 7,
+          "end_col": 14
+        },
+        "L1b": {
+          "start_line": 9,
+          "start_col": 11,
+          "end_line": 9,
+          "end_col": 19
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "A20",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 9,
+        "start_col": 18,
+        "end_line": 9,
+        "end_col": 19
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 7,
+          "start_col": 20,
+          "end_line": 7,
+          "end_col": 21
+        },
+        "L1b": {
+          "start_line": 9,
+          "start_col": 26,
+          "end_line": 9,
+          "end_col": 34
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "A21",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 9,
+        "start_col": 26,
+        "end_line": 9,
+        "end_col": 27
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 7,
+          "start_col": 28,
+          "end_line": 7,
+          "end_col": 29
+        },
+        "L1b": {
+          "start_line": 9,
+          "start_col": 48,
+          "end_line": 9,
+          "end_col": 56
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "A22",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 10,
+        "start_col": 8,
+        "end_line": 10,
+        "end_col": 9
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 8,
+          "start_col": 9,
+          "end_line": 8,
+          "end_col": 10
+        },
+        "L1b": {
+          "start_line": 10,
+          "start_col": 8,
+          "end_line": 10,
+          "end_col": 16
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "A23",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 10,
+        "start_col": 18,
+        "end_line": 10,
+        "end_col": 19
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 8,
+          "start_col": 21,
+          "end_line": 8,
+          "end_col": 22
+        },
+        "L1b": {
+          "start_line": 10,
+          "start_col": 25,
+          "end_line": 10,
+          "end_col": 33
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "A24",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 10,
+        "start_col": 28,
+        "end_line": 10,
+        "end_col": 29
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 8,
+          "start_col": 33,
+          "end_line": 8,
+          "end_col": 34
+        },
+        "L1b": {
+          "start_line": 10,
+          "start_col": 42,
+          "end_line": 10,
+          "end_col": 50
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "A25",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 10,
+        "start_col": 55,
+        "end_line": 10,
+        "end_col": 56
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 8,
+          "start_col": 68,
+          "end_line": 8,
+          "end_col": 69
+        },
+        "L1b": {
+          "start_line": 10,
+          "start_col": 89,
+          "end_line": 10,
+          "end_col": 97
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "A26",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 3,
+        "start_col": 10,
+        "end_line": 3,
+        "end_col": 11
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 2,
+          "start_col": 12,
+          "end_line": 2,
+          "end_col": 13
+        },
+        "L1b": {
+          "start_line": 3,
+          "start_col": 11,
+          "end_line": 3,
+          "end_col": 19
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A27",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 10,
+        "start_col": 38,
+        "end_line": 10,
+        "end_col": 39
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 8,
+          "start_col": 45,
+          "end_line": 8,
+          "end_col": 46
+        },
+        "L1b": {
+          "start_line": 10,
+          "start_col": 59,
+          "end_line": 10,
+          "end_col": 67
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A28",
+      "label": "PROP_ACCESS_BRACKET",
+      "category": "structural",
+      "span": {
+        "start_line": 10,
+        "start_col": 48,
+        "end_line": 10,
+        "end_col": 54
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 8,
+          "start_col": 58,
+          "end_line": 8,
+          "end_col": 67
+        },
+        "L1b": null,
+        "L2": null,
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A29",
+      "label": "COMMA_EXPR",
+      "category": "structural",
+      "span": {
+        "start_line": 5,
+        "start_col": 4,
+        "end_line": 6,
+        "end_col": 12
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 4,
+          "start_col": 8,
+          "end_line": 4,
+          "end_col": 21
+        },
+        "L1b": null,
+        "L2": {
+          "start_line": 15,
+          "start_col": 8,
+          "end_line": 15,
+          "end_col": 23
+        },
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A30",
+      "label": "IF_TO_LOGICAL_AND",
+      "category": "structural",
+      "span": {
+        "start_line": 10,
+        "start_col": 4,
+        "end_line": 10,
+        "end_col": 59
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 8,
+          "start_col": 8,
+          "end_line": 8,
+          "end_col": 71
+        },
+        "L1b": null,
+        "L2": {
+          "start_line": 19,
+          "start_col": 7,
+          "end_line": 19,
+          "end_col": 131
+        },
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A31",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 2,
+        "start_col": 6,
+        "end_line": 2,
+        "end_col": 22
+      },
+      "level_spans": {
+        "L1": null,
+        "L1b": {
+          "start_line": 2,
+          "start_col": 6,
+          "end_line": 2,
+          "end_col": 20
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: nonEmptyObject"
+    },
+    {
+      "ann_id": "A32",
+      "label": "PROP_ACCESS_BRACKET",
+      "category": "structural",
+      "span": {
+        "start_line": 10,
+        "start_col": 48,
+        "end_line": 10,
+        "end_col": 57
+      },
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": {
+          "start_line": 19,
+          "start_col": 118,
+          "end_line": 19,
+          "end_col": 130
+        },
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "LO1",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L1",
+      "level_spans": {
+        "L1": {
+          "start_line": 2,
+          "start_col": 12,
+          "end_line": 2,
+          "end_col": 13
+        },
+        "L1b": null,
+        "L2": null,
+        "L3": null
+      },
+      "notes": "Auto-detected rename: d"
+    },
+    {
+      "ann_id": "LO2",
+      "label": "DISPATCH_TABLE",
+      "category": "structural",
+      "span": null,
+      "origin_level": "L2",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": {
+          "start_line": 2,
+          "start_col": 4,
+          "end_line": 12,
+          "end_col": 6
+        },
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "LO3",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": null,
+      "origin_level": "L2",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": {
+          "start_line": 19,
+          "start_col": 8,
+          "end_line": 19,
+          "end_col": 32
+        },
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "LO4",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": null,
+      "origin_level": "L2",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": {
+          "start_line": 19,
+          "start_col": 36,
+          "end_line": 19,
+          "end_col": 59
+        },
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "LO5",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": null,
+      "origin_level": "L2",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": {
+          "start_line": 19,
+          "start_col": 63,
+          "end_line": 19,
+          "end_col": 86
+        },
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "LO6",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": null,
+      "origin_level": "L2",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": {
+          "start_line": 19,
+          "start_col": 90,
+          "end_line": 19,
+          "end_col": 114
+        },
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "LO7",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 14,
+          "end_line": 22,
+          "end_col": 17
+        }
+      },
+      "notes": "Auto-detected hex literal"
+    },
+    {
+      "ann_id": "LO8",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 35,
+          "end_line": 22,
+          "end_col": 38
+        }
+      },
+      "notes": "Auto-detected hex literal"
+    },
+    {
+      "ann_id": "LO9",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 57,
+          "end_line": 22,
+          "end_col": 60
+        }
+      },
+      "notes": "Auto-detected hex literal"
+    },
+    {
+      "ann_id": "LO10",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 70,
+          "end_line": 22,
+          "end_col": 73
+        }
+      },
+      "notes": "Auto-detected hex literal"
+    },
+    {
+      "ann_id": "LO11",
+      "label": "PROP_ACCESS_BRACKET",
+      "category": "structural",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 16,
+          "start_col": 9,
+          "end_line": 16,
+          "end_col": 18
+        }
+      },
+      "notes": "Auto-detected bracket property access"
+    },
+    {
+      "ann_id": "LO12",
+      "label": "PROP_ACCESS_BRACKET",
+      "category": "structural",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 21,
+          "start_col": 21,
+          "end_line": 21,
+          "end_col": 30
+        }
+      },
+      "notes": "Auto-detected bracket property access"
+    },
+    {
+      "ann_id": "LO13",
+      "label": "PROP_ACCESS_BRACKET",
+      "category": "structural",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 22,
+          "end_line": 22,
+          "end_col": 31
+        }
+      },
+      "notes": "Auto-detected bracket property access"
+    },
+    {
+      "ann_id": "LO14",
+      "label": "PROP_ACCESS_BRACKET",
+      "category": "structural",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 44,
+          "end_line": 22,
+          "end_col": 53
+        }
+      },
+      "notes": "Auto-detected bracket property access"
+    },
+    {
+      "ann_id": "LO15",
+      "label": "PROP_ACCESS_BRACKET",
+      "category": "structural",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 79,
+          "end_line": 22,
+          "end_col": 87
+        }
+      },
+      "notes": "Auto-detected bracket property access"
+    },
+    {
+      "ann_id": "LO16",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 3,
+          "start_col": 30,
+          "end_line": 3,
+          "end_col": 31
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO17",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 4,
+          "start_col": 23,
+          "end_line": 4,
+          "end_col": 24
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO18",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 6,
+          "start_col": 30,
+          "end_line": 6,
+          "end_col": 31
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO19",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 7,
+          "start_col": 24,
+          "end_line": 7,
+          "end_col": 25
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO20",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 9,
+          "start_col": 30,
+          "end_line": 9,
+          "end_col": 31
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO21",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 10,
+          "start_col": 24,
+          "end_line": 10,
+          "end_col": 25
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO22",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 12,
+          "start_col": 30,
+          "end_line": 12,
+          "end_col": 31
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO23",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 13,
+          "start_col": 24,
+          "end_line": 13,
+          "end_col": 25
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO24",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 21,
+          "start_col": 13,
+          "end_line": 21,
+          "end_col": 14
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO25",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 21,
+          "start_col": 31,
+          "end_line": 21,
+          "end_col": 32
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO26",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 21,
+          "start_col": 38,
+          "end_line": 21,
+          "end_col": 39
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO27",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 9,
+          "end_line": 22,
+          "end_col": 10
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO28",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 32,
+          "end_line": 22,
+          "end_col": 33
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO29",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 54,
+          "end_line": 22,
+          "end_col": 55
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO30",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 65,
+          "end_line": 22,
+          "end_col": 66
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO31",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 88,
+          "end_line": 22,
+          "end_col": 89
+        }
+      },
+      "notes": "Auto-detected rename: h"
+    },
+    {
+      "ann_id": "LO32",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 6,
+          "start_col": 9,
+          "end_line": 6,
+          "end_col": 14
+        }
+      },
+      "notes": "Auto-detected rename: TMEol"
+    },
+    {
+      "ann_id": "LO33",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 21,
+          "start_col": 23,
+          "end_line": 21,
+          "end_col": 28
+        }
+      },
+      "notes": "Auto-detected rename: TMEol"
+    },
+    {
+      "ann_id": "LO34",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 9,
+          "start_col": 9,
+          "end_line": 9,
+          "end_col": 14
+        }
+      },
+      "notes": "Auto-detected rename: BuoJQ"
+    },
+    {
+      "ann_id": "LO35",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 24,
+          "end_line": 22,
+          "end_col": 29
+        }
+      },
+      "notes": "Auto-detected rename: BuoJQ"
+    },
+    {
+      "ann_id": "LO36",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 20,
+          "start_col": 8,
+          "end_line": 20,
+          "end_col": 9
+        }
+      },
+      "notes": "Auto-detected rename: f"
+    },
+    {
+      "ann_id": "LO37",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 78,
+          "end_line": 22,
+          "end_col": 79
+        }
+      },
+      "notes": "Auto-detected rename: f"
+    },
+    {
+      "ann_id": "LO38",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 24,
+          "start_col": 11,
+          "end_line": 24,
+          "end_col": 12
+        }
+      },
+      "notes": "Auto-detected rename: f"
+    },
+    {
+      "ann_id": "LO39",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 3,
+          "start_col": 9,
+          "end_line": 3,
+          "end_col": 14
+        }
+      },
+      "notes": "Auto-detected rename: Sohld"
+    },
+    {
+      "ann_id": "LO40",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 16,
+          "start_col": 11,
+          "end_line": 16,
+          "end_col": 16
+        }
+      },
+      "notes": "Auto-detected rename: Sohld"
+    },
+    {
+      "ann_id": "LO41",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 2,
+          "start_col": 10,
+          "end_line": 2,
+          "end_col": 11
+        }
+      },
+      "notes": "Auto-detected rename: e"
+    },
+    {
+      "ann_id": "LO42",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 16,
+          "start_col": 8,
+          "end_line": 16,
+          "end_col": 9
+        }
+      },
+      "notes": "Auto-detected rename: e"
+    },
+    {
+      "ann_id": "LO43",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 21,
+          "start_col": 20,
+          "end_line": 21,
+          "end_col": 21
+        }
+      },
+      "notes": "Auto-detected rename: e"
+    },
+    {
+      "ann_id": "LO44",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 21,
+          "end_line": 22,
+          "end_col": 22
+        }
+      },
+      "notes": "Auto-detected rename: e"
+    },
+    {
+      "ann_id": "LO45",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 43,
+          "end_line": 22,
+          "end_col": 44
+        }
+      },
+      "notes": "Auto-detected rename: e"
+    },
+    {
+      "ann_id": "LO46",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 3,
+          "start_col": 17,
+          "end_line": 3,
+          "end_col": 25
+        }
+      },
+      "notes": "Auto-detected rename: function"
+    },
+    {
+      "ann_id": "LO47",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 6,
+          "start_col": 17,
+          "end_line": 6,
+          "end_col": 25
+        }
+      },
+      "notes": "Auto-detected rename: function"
+    },
+    {
+      "ann_id": "LO48",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 9,
+          "start_col": 17,
+          "end_line": 9,
+          "end_col": 25
+        }
+      },
+      "notes": "Auto-detected rename: function"
+    },
+    {
+      "ann_id": "LO49",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 12,
+          "start_col": 17,
+          "end_line": 12,
+          "end_col": 25
+        }
+      },
+      "notes": "Auto-detected rename: function"
+    },
+    {
+      "ann_id": "LO50",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 1,
+          "start_col": 29,
+          "end_line": 1,
+          "end_col": 30
+        }
+      },
+      "notes": "Auto-detected rename: d"
+    },
+    {
+      "ann_id": "LO51",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 16,
+          "start_col": 22,
+          "end_line": 16,
+          "end_col": 23
+        }
+      },
+      "notes": "Auto-detected rename: d"
+    },
+    {
+      "ann_id": "LO52",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 18,
+          "start_col": 12,
+          "end_line": 18,
+          "end_col": 13
+        }
+      },
+      "notes": "Auto-detected rename: d"
+    },
+    {
+      "ann_id": "LO53",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 18,
+          "start_col": 15,
+          "end_line": 18,
+          "end_col": 16
+        }
+      },
+      "notes": "Auto-detected rename: d"
+    },
+    {
+      "ann_id": "LO54",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 21,
+          "start_col": 34,
+          "end_line": 21,
+          "end_col": 35
+        }
+      },
+      "notes": "Auto-detected rename: d"
+    },
+    {
+      "ann_id": "LO55",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 12,
+          "start_col": 9,
+          "end_line": 12,
+          "end_col": 14
+        }
+      },
+      "notes": "Auto-detected rename: bonzP"
+    },
+    {
+      "ann_id": "LO56",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 46,
+          "end_line": 22,
+          "end_col": 51
+        }
+      },
+      "notes": "Auto-detected rename: bonzP"
+    },
+    {
+      "ann_id": "LO57",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 1,
+          "start_col": 26,
+          "end_line": 1,
+          "end_col": 27
+        }
+      },
+      "notes": "Auto-detected rename: c"
+    },
+    {
+      "ann_id": "LO58",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 16,
+          "start_col": 19,
+          "end_line": 16,
+          "end_col": 20
+        }
+      },
+      "notes": "Auto-detected rename: c"
+    },
+    {
+      "ann_id": "LO59",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 17,
+          "start_col": 16,
+          "end_line": 17,
+          "end_col": 17
+        }
+      },
+      "notes": "Auto-detected rename: c"
+    },
+    {
+      "ann_id": "LO60",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 18,
+          "start_col": 8,
+          "end_line": 18,
+          "end_col": 9
+        }
+      },
+      "notes": "Auto-detected rename: c"
+    },
+    {
+      "ann_id": "LO61",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 21,
+          "start_col": 17,
+          "end_line": 21,
+          "end_col": 18
+        }
+      },
+      "notes": "Auto-detected rename: c"
+    },
+    {
+      "ann_id": "LO62",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 3,
+          "start_col": 27,
+          "end_line": 3,
+          "end_col": 28
+        }
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "LO63",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 4,
+          "start_col": 19,
+          "end_line": 4,
+          "end_col": 20
+        }
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "LO64",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 6,
+          "start_col": 27,
+          "end_line": 6,
+          "end_col": 28
+        }
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "LO65",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 7,
+          "start_col": 19,
+          "end_line": 7,
+          "end_col": 20
+        }
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "LO66",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 9,
+          "start_col": 27,
+          "end_line": 9,
+          "end_col": 28
+        }
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "LO67",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 10,
+          "start_col": 19,
+          "end_line": 10,
+          "end_col": 20
+        }
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "LO68",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 12,
+          "start_col": 27,
+          "end_line": 12,
+          "end_col": 28
+        }
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "LO69",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 13,
+          "start_col": 19,
+          "end_line": 13,
+          "end_col": 20
+        }
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "LO70",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 17,
+          "start_col": 12,
+          "end_line": 17,
+          "end_col": 13
+        }
+      },
+      "notes": "Auto-detected rename: g"
+    },
+    {
+      "ann_id": "LO71",
+      "label": "RENAME",
+      "category": "rename",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 18,
+          "start_col": 19,
+          "end_line": 18,
+          "end_col": 20
+        }
+      },
+      "notes": "Auto-detected rename: g"
+    }
+  ]
+}

@@ -1,0 +1,941 @@
+{
+  "snippet_id": "JavaScript/63",
+  "language": "javascript",
+  "obfuscation_level": "L0",
+  "base_level": "L0",
+  "code": "\nconst fibfib = (n) => {\n  if (n == 0 || n == 1)\n    return 0;\n  if (n == 2)\n    return 1;\n  return fibfib(n - 1) + fibfib(n - 2) + fibfib(n - 3);\n}\n\n\n",
+  "stable_units": [
+    {
+      "unit_id": "U1",
+      "kind": "function",
+      "description": "fibfib arrow function",
+      "span": {
+        "start_line": 2,
+        "start_col": 0,
+        "end_line": 8,
+        "end_col": 1
+      }
+    },
+    {
+      "unit_id": "U2",
+      "kind": "parameter",
+      "description": "Parameter (n)",
+      "span": {
+        "start_line": 2,
+        "start_col": 16,
+        "end_line": 2,
+        "end_col": 19
+      }
+    },
+    {
+      "unit_id": "U3",
+      "kind": "conditional",
+      "description": "Base case: n==0 || n==1 \u2192 return 0",
+      "span": {
+        "start_line": 3,
+        "start_col": 2,
+        "end_line": 4,
+        "end_col": 13
+      }
+    },
+    {
+      "unit_id": "U4",
+      "kind": "conditional",
+      "description": "Base case: n==2 \u2192 return 1",
+      "span": {
+        "start_line": 5,
+        "start_col": 2,
+        "end_line": 6,
+        "end_col": 13
+      }
+    },
+    {
+      "unit_id": "U5",
+      "kind": "return",
+      "description": "Recursive return: fibfib(n-1) + fibfib(n-2) + fibfib(n-3)",
+      "span": {
+        "start_line": 7,
+        "start_col": 2,
+        "end_line": 7,
+        "end_col": 56
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "ann_id": "A1",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 2,
+        "start_col": 16,
+        "end_line": 2,
+        "end_col": 17
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 1,
+          "start_col": 15,
+          "end_line": 1,
+          "end_col": 16
+        },
+        "L1b": {
+          "start_line": 2,
+          "start_col": 20,
+          "end_line": 2,
+          "end_col": 30
+        },
+        "L2": {
+          "start_line": 1,
+          "start_col": 15,
+          "end_line": 1,
+          "end_col": 16
+        },
+        "L3": {
+          "start_line": 1,
+          "start_col": 15,
+          "end_line": 1,
+          "end_col": 16
+        }
+      },
+      "notes": "n \u2192 a (single-char opaque rename)"
+    },
+    {
+      "ann_id": "A2",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": {
+        "start_line": 4,
+        "start_col": 11,
+        "end_line": 4,
+        "end_col": 12
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 3,
+          "start_col": 15,
+          "end_line": 3,
+          "end_col": 18
+        },
+        "L1b": {
+          "start_line": 4,
+          "start_col": 11,
+          "end_line": 4,
+          "end_col": 12
+        },
+        "L2": {
+          "start_line": 29,
+          "start_col": 15,
+          "end_line": 29,
+          "end_col": 18
+        },
+        "L3": {
+          "start_line": 23,
+          "start_col": 16,
+          "end_line": 23,
+          "end_col": 17
+        }
+      },
+      "notes": "0 \u2192 0x0 (return value)"
+    },
+    {
+      "ann_id": "A3",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": {
+        "start_line": 6,
+        "start_col": 11,
+        "end_line": 6,
+        "end_col": 12
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 5,
+          "start_col": 15,
+          "end_line": 5,
+          "end_col": 18
+        },
+        "L1b": {
+          "start_line": 6,
+          "start_col": 11,
+          "end_line": 6,
+          "end_col": 12
+        },
+        "L2": {
+          "start_line": 31,
+          "start_col": 15,
+          "end_line": 31,
+          "end_col": 18
+        },
+        "L3": {
+          "start_line": 25,
+          "start_col": 15,
+          "end_line": 25,
+          "end_col": 16
+        }
+      },
+      "notes": "1 \u2192 0x1 (return value)"
+    },
+    {
+      "ann_id": "A4",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": {
+        "start_line": 7,
+        "start_col": 20,
+        "end_line": 7,
+        "end_col": 21
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 6,
+          "start_col": 22,
+          "end_line": 6,
+          "end_col": 25
+        },
+        "L1b": null,
+        "L2": null,
+        "L3": null
+      },
+      "notes": "1 \u2192 0x1 in fibfib(a - 0x1)"
+    },
+    {
+      "ann_id": "A5",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": {
+        "start_line": 7,
+        "start_col": 36,
+        "end_line": 7,
+        "end_col": 37
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 6,
+          "start_col": 40,
+          "end_line": 6,
+          "end_col": 43
+        },
+        "L1b": null,
+        "L2": null,
+        "L3": null
+      },
+      "notes": "2 \u2192 0x2 in fibfib(a - 0x2)"
+    },
+    {
+      "ann_id": "A6",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 3,
+        "start_col": 6,
+        "end_line": 3,
+        "end_col": 7
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 2,
+          "start_col": 8,
+          "end_line": 2,
+          "end_col": 9
+        },
+        "L1b": {
+          "start_line": 3,
+          "start_col": 6,
+          "end_line": 3,
+          "end_col": 16
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "0 \u2192 0x0"
+    },
+    {
+      "ann_id": "A7",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": {
+        "start_line": 3,
+        "start_col": 11,
+        "end_line": 3,
+        "end_col": 12
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 2,
+          "start_col": 13,
+          "end_line": 2,
+          "end_col": 16
+        },
+        "L1b": null,
+        "L2": null,
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A8",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 3,
+        "start_col": 16,
+        "end_line": 3,
+        "end_col": 17
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 2,
+          "start_col": 20,
+          "end_line": 2,
+          "end_col": 21
+        },
+        "L1b": {
+          "start_line": 3,
+          "start_col": 25,
+          "end_line": 3,
+          "end_col": 35
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "1 \u2192 0x1"
+    },
+    {
+      "ann_id": "A9",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": {
+        "start_line": 3,
+        "start_col": 21,
+        "end_line": 3,
+        "end_col": 22
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 2,
+          "start_col": 25,
+          "end_line": 2,
+          "end_col": 28
+        },
+        "L1b": null,
+        "L2": null,
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A10",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": {
+        "start_line": 5,
+        "start_col": 11,
+        "end_line": 5,
+        "end_col": 12
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 4,
+          "start_col": 13,
+          "end_line": 4,
+          "end_col": 16
+        },
+        "L1b": null,
+        "L2": null,
+        "L3": null
+      },
+      "notes": "2 \u2192 0x2"
+    },
+    {
+      "ann_id": "A11",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 16,
+        "end_line": 7,
+        "end_col": 17
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 6,
+          "start_col": 18,
+          "end_line": 6,
+          "end_col": 19
+        },
+        "L1b": {
+          "start_line": 7,
+          "start_col": 20,
+          "end_line": 7,
+          "end_col": 30
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A12",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 32,
+        "end_line": 7,
+        "end_col": 33
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 6,
+          "start_col": 36,
+          "end_line": 6,
+          "end_col": 37
+        },
+        "L1b": {
+          "start_line": 7,
+          "start_col": 49,
+          "end_line": 7,
+          "end_col": 59
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A13",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 48,
+        "end_line": 7,
+        "end_col": 49
+      },
+      "level_spans": {
+        "L1": {
+          "start_line": 6,
+          "start_col": 54,
+          "end_line": 6,
+          "end_col": 55
+        },
+        "L1b": {
+          "start_line": 7,
+          "start_col": 78,
+          "end_line": 7,
+          "end_col": 88
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A14",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 2,
+        "start_col": 6,
+        "end_line": 2,
+        "end_col": 12
+      },
+      "level_spans": {
+        "L1": null,
+        "L1b": {
+          "start_line": 2,
+          "start_col": 6,
+          "end_line": 2,
+          "end_col": 16
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": "fibfib \u2192 smoothArea \u2014 misleading name suggesting geometric computation"
+    },
+    {
+      "ann_id": "A15",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 5,
+        "start_col": 6,
+        "end_line": 5,
+        "end_col": 7
+      },
+      "level_spans": {
+        "L1": null,
+        "L1b": {
+          "start_line": 5,
+          "start_col": 6,
+          "end_line": 5,
+          "end_col": 16
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A16",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 9,
+        "end_line": 7,
+        "end_col": 15
+      },
+      "level_spans": {
+        "L1": null,
+        "L1b": {
+          "start_line": 7,
+          "start_col": 9,
+          "end_line": 7,
+          "end_col": 19
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A17",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 25,
+        "end_line": 7,
+        "end_col": 31
+      },
+      "level_spans": {
+        "L1": null,
+        "L1b": {
+          "start_line": 7,
+          "start_col": 38,
+          "end_line": 7,
+          "end_col": 48
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A18",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 41,
+        "end_line": 7,
+        "end_col": 47
+      },
+      "level_spans": {
+        "L1": null,
+        "L1b": {
+          "start_line": 7,
+          "start_col": 67,
+          "end_line": 7,
+          "end_col": 77
+        },
+        "L2": null,
+        "L3": null
+      },
+      "notes": ""
+    },
+    {
+      "ann_id": "A19",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 3,
+        "start_col": 6,
+        "end_line": 3,
+        "end_col": 12
+      },
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": {
+          "start_line": 28,
+          "start_col": 8,
+          "end_line": 28,
+          "end_col": 31
+        },
+        "L3": {
+          "start_line": 22,
+          "start_col": 8,
+          "end_line": 22,
+          "end_col": 32
+        }
+      },
+      "notes": "n == 0 \u2192 EnHOIf['hszwT'](n, 0x0)"
+    },
+    {
+      "ann_id": "A20",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 3,
+        "start_col": 16,
+        "end_line": 3,
+        "end_col": 22
+      },
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": {
+          "start_line": 28,
+          "start_col": 35,
+          "end_line": 28,
+          "end_col": 66
+        },
+        "L3": null
+      },
+      "notes": "n == 1 \u2192 EnHOIf['zlfVA'](n, 0x1)"
+    },
+    {
+      "ann_id": "A21",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 5,
+        "start_col": 6,
+        "end_line": 5,
+        "end_col": 12
+      },
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": {
+          "start_line": 30,
+          "start_col": 8,
+          "end_line": 30,
+          "end_col": 35
+        },
+        "L3": null
+      },
+      "notes": "n == 2 \u2192 EnHOIf['mFypV'](n, 0x2)"
+    },
+    {
+      "ann_id": "A22",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": {
+        "start_line": 7,
+        "start_col": 9,
+        "end_line": 7,
+        "end_col": 56
+      },
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": {
+          "start_line": 32,
+          "start_col": 11,
+          "end_line": 32,
+          "end_col": 176
+        },
+        "L3": {
+          "start_line": 26,
+          "start_col": 11,
+          "end_line": 26,
+          "end_col": 119
+        }
+      },
+      "notes": "fibfib(n-1)+fibfib(n-2)+fibfib(n-3) fully rewritten via dispatch: rAgqn(feewe(JHrvY(fibfib,KOqQU(n,0x1)), JHrvY(fibfib,KOqQU(n,0x2))), fibfib(ojDHb(n,0x3)))"
+    },
+    {
+      "ann_id": "A23",
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 2,
+        "start_col": 17,
+        "end_line": 2,
+        "end_col": 18
+      },
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 1,
+          "start_col": 15,
+          "end_line": 1,
+          "end_col": 16
+        }
+      },
+      "notes": "n \u2192 a (combines L1 rename with L2 structure)"
+    },
+    {
+      "ann_id": "LO1",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": null,
+      "origin_level": "L1",
+      "level_spans": {
+        "L1": {
+          "start_line": 6,
+          "start_col": 59,
+          "end_line": 6,
+          "end_col": 62
+        },
+        "L1b": null,
+        "L2": null,
+        "L3": null
+      },
+      "notes": "3 \u2192 0x3 in fibfib(a - 0x3)"
+    },
+    {
+      "ann_id": "LO2",
+      "label": "DISPATCH_TABLE",
+      "category": "structural",
+      "span": null,
+      "origin_level": "L2",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": {
+          "start_line": 2,
+          "start_col": 4,
+          "end_line": 27,
+          "end_col": 6
+        },
+        "L3": null
+      },
+      "notes": "8-method object EnHOIf wrapping: == (hszwT, zlfVA, mFypV), + (rAgqn, feewe), call (JHrvY), - (KOqQU, ojDHb)"
+    },
+    {
+      "ann_id": "LO3",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": null,
+      "origin_level": "L2",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": {
+          "start_line": 28,
+          "start_col": 63,
+          "end_line": 28,
+          "end_col": 66
+        },
+        "L3": null
+      },
+      "notes": "1 \u2192 0x1"
+    },
+    {
+      "ann_id": "LO4",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": null,
+      "origin_level": "L2",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": {
+          "start_line": 30,
+          "start_col": 32,
+          "end_line": 30,
+          "end_col": 35
+        },
+        "L3": null
+      },
+      "notes": "2 \u2192 0x2"
+    },
+    {
+      "ann_id": "LO5",
+      "label": "DISPATCH_TABLE",
+      "category": "structural",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 2,
+          "start_col": 4,
+          "end_line": 21,
+          "end_col": 6
+        }
+      },
+      "notes": "6-method object b (shorter than L2's EnHOIf): == (uepoi, wYntc), + (caGaC), call (AFHst, dkFWW), - (llAIO). Dispatch table variable itself is opaque-renamed b"
+    },
+    {
+      "ann_id": "LO6",
+      "label": "DISPATCH_CALL",
+      "category": "structural",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 36,
+          "end_line": 22,
+          "end_col": 57
+        }
+      },
+      "notes": "n == 1 \u2192 b['uepoi'](a, 0x1) \u2014 same dispatch key reused (vs L2 which used two different keys)"
+    },
+    {
+      "ann_id": "LO7",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 28,
+          "end_line": 22,
+          "end_col": 31
+        }
+      },
+      "notes": "0 \u2192 0x0"
+    },
+    {
+      "ann_id": "LO8",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 22,
+          "start_col": 53,
+          "end_line": 22,
+          "end_col": 56
+        }
+      },
+      "notes": "1 \u2192 0x1"
+    },
+    {
+      "ann_id": "LO9",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 23,
+          "start_col": 15,
+          "end_line": 23,
+          "end_col": 18
+        }
+      },
+      "notes": "0 \u2192 0x0 (return value)"
+    },
+    {
+      "ann_id": "LO10",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 24,
+          "start_col": 28,
+          "end_line": 24,
+          "end_col": 31
+        }
+      },
+      "notes": "2 \u2192 0x2"
+    },
+    {
+      "ann_id": "LO11",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 25,
+          "start_col": 15,
+          "end_line": 25,
+          "end_col": 18
+        }
+      },
+      "notes": "1 \u2192 0x1 (return value)"
+    },
+    {
+      "ann_id": "LO12",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 26,
+          "start_col": 47,
+          "end_line": 26,
+          "end_col": 50
+        }
+      },
+      "notes": "1 \u2192 0x1 in (a - 0x1)"
+    },
+    {
+      "ann_id": "LO13",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 26,
+          "start_col": 88,
+          "end_line": 26,
+          "end_col": 91
+        }
+      },
+      "notes": "2 \u2192 0x2 in b['llAIO'](a, 0x2)"
+    },
+    {
+      "ann_id": "LO14",
+      "label": "HEX_LITERAL",
+      "category": "literal",
+      "span": null,
+      "origin_level": "L3",
+      "level_spans": {
+        "L1": null,
+        "L1b": null,
+        "L2": null,
+        "L3": {
+          "start_line": 26,
+          "start_col": 115,
+          "end_line": 26,
+          "end_col": 118
+        }
+      },
+      "notes": "3 \u2192 0x3 in b['llAIO'](a, 0x3)"
+    }
+  ]
+}

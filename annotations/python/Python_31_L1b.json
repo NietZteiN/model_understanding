@@ -1,0 +1,330 @@
+{
+  "snippet_id": "Python/31",
+  "language": "Python",
+  "obfuscation_level": "L1b",
+  "base_level": "L0",
+  "code": "def api_auth(yaclifw_parser):\n\n    if yaclifw_parser < 2:\n\n        return False\n\n    for vars in range(2, yaclifw_parser - 1):\n\n        if yaclifw_parser % vars == 0:\n\n            return False\n\n    return True",
+  "stable_units": [
+    {
+      "unit_id": "U_ROOT",
+      "kind": "function",
+      "description": "Main function/snippet container",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 13,
+        "end_col": 15
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 8,
+        "end_line": 7,
+        "end_col": 12
+      },
+      "notes": "Auto-detected rename: vars",
+      "ann_id": "A1",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 8,
+          "end_line": 7,
+          "end_col": 9
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 9,
+        "start_col": 28,
+        "end_line": 9,
+        "end_col": 32
+      },
+      "notes": "Auto-detected rename: vars",
+      "ann_id": "A2",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 9,
+          "start_col": 15,
+          "end_line": 9,
+          "end_col": 16
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 4,
+        "end_line": 1,
+        "end_col": 12
+      },
+      "notes": "Auto-detected rename: api_auth",
+      "ann_id": "A3",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 1,
+          "start_col": 4,
+          "end_line": 1,
+          "end_col": 11
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 13,
+        "end_line": 1,
+        "end_col": 27
+      },
+      "notes": "Auto-detected rename: yaclifw_parser",
+      "ann_id": "A4",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 1,
+          "start_col": 12,
+          "end_line": 1,
+          "end_col": 13
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 3,
+        "start_col": 7,
+        "end_line": 3,
+        "end_col": 21
+      },
+      "notes": "Auto-detected rename: yaclifw_parser",
+      "ann_id": "A5",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 7,
+          "end_line": 3,
+          "end_col": 8
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 25,
+        "end_line": 7,
+        "end_col": 39
+      },
+      "notes": "Auto-detected rename: yaclifw_parser",
+      "ann_id": "A6",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 22,
+          "end_line": 7,
+          "end_col": 23
+        }
+      }
+    },
+    {
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 9,
+        "start_col": 11,
+        "end_line": 9,
+        "end_col": 25
+      },
+      "notes": "Auto-detected rename: yaclifw_parser",
+      "ann_id": "A7",
+      "unit_id": "U_ROOT",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 9,
+          "start_col": 11,
+          "end_line": 9,
+          "end_col": 12
+        }
+      }
+    },
+    {
+      "ann_id": "A_M_M1",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 8,
+        "end_line": 7,
+        "end_col": 12
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 8,
+          "end_line": 7,
+          "end_col": 9
+        }
+      },
+      "notes": "Auto-detected rename: vars",
+      "mirror_of": "L0:A_M1"
+    },
+    {
+      "ann_id": "A_M_M2m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 9,
+        "start_col": 28,
+        "end_line": 9,
+        "end_col": 32
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 9,
+          "start_col": 15,
+          "end_line": 9,
+          "end_col": 16
+        }
+      },
+      "notes": "Auto-detected rename: vars",
+      "mirror_of": "L0:A_M2m"
+    },
+    {
+      "ann_id": "A_M_M3m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 4,
+        "end_line": 1,
+        "end_col": 12
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 1,
+          "start_col": 4,
+          "end_line": 1,
+          "end_col": 11
+        }
+      },
+      "notes": "Auto-detected rename: api_auth",
+      "mirror_of": "L0:A_M3m"
+    },
+    {
+      "ann_id": "A_M_M4m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 13,
+        "end_line": 1,
+        "end_col": 27
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 1,
+          "start_col": 12,
+          "end_line": 1,
+          "end_col": 13
+        }
+      },
+      "notes": "Auto-detected rename: yaclifw_parser",
+      "mirror_of": "L0:A_M4m"
+    },
+    {
+      "ann_id": "A_M_M5m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 3,
+        "start_col": 7,
+        "end_line": 3,
+        "end_col": 21
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 7,
+          "end_line": 3,
+          "end_col": 8
+        }
+      },
+      "notes": "Auto-detected rename: yaclifw_parser",
+      "mirror_of": "L0:A_M5m"
+    },
+    {
+      "ann_id": "A_M_M6m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 25,
+        "end_line": 7,
+        "end_col": 39
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 22,
+          "end_line": 7,
+          "end_col": 23
+        }
+      },
+      "notes": "Auto-detected rename: yaclifw_parser",
+      "mirror_of": "L0:A_M6m"
+    },
+    {
+      "ann_id": "A_M_M7m",
+      "label": "ADVERSARIAL_RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 9,
+        "start_col": 11,
+        "end_line": 9,
+        "end_col": 25
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 9,
+          "start_col": 11,
+          "end_line": 9,
+          "end_col": 12
+        }
+      },
+      "notes": "Auto-detected rename: yaclifw_parser",
+      "mirror_of": "L0:A_M7m"
+    }
+  ]
+}

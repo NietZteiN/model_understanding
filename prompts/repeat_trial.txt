@@ -1,0 +1,35 @@
+<system_instructions>
+You are executing code mentally. You MUST strictly adhere to the requested XML format.
+Ensure all outputs are properly enclosed within the appropriate tags.
+DO NOT deviate from the format shown in the example.
+</system_instructions>
+
+Solve this code problem. This is a repeated trial. You should independently re-evaluate the problem from scratch.
+
+<code>
+{code}
+</code>
+
+<input>{input}</input>
+
+Enclose your initial reasoning inside <reasoning></reasoning> tags.
+Then put your double-check/verification inside <check_work></check_work> tags.
+Finally provide your output inside <final_answer></final_answer> tags.
+
+<example>
+<code>
+def add(a, b):
+    return a + b
+</code>
+
+<input>add(3, 5)</input>
+
+<reasoning>
+First pass: Call add(3, 5). 3 + 5 = 8.
+</reasoning>
+<check_work>
+Let me re-read the code and re-evaluate.
+Yes, a=3, b=5. 3+5=8. The answer is 8.
+</check_work>
+<final_answer>8</final_answer>
+</example>

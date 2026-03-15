@@ -1,0 +1,34 @@
+<system_instructions>
+You are executing code mentally. You MUST strictly adhere to the requested structure.
+DO NOT deviate from the format shown in the example.
+</system_instructions>
+
+Solve this code problem.
+
+<code>
+{code}
+</code>
+
+<input>{input}</input>
+
+Think through the problem step by step inside <reasoning></reasoning> tags.
+Then provide your final answer in EXACTLY this JSON format on its own line:
+
+{{"answer": "<your answer>"}}
+
+Your response MUST end with the JSON line above.
+
+<example>
+<code>
+def add(a, b):
+    return a + b
+</code>
+
+<input>add(3, 5)</input>
+
+<reasoning>
+Call add(3, 5).
+  return 3 + 5 = 8
+</reasoning>
+{{"answer": "8"}}
+</example>

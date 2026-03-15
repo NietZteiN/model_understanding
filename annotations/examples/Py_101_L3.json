@@ -1,0 +1,248 @@
+{
+  "snippet_id": "Python/101",
+  "language": "python",
+  "obfuscation_level": "L3",
+  "base_level": "L0",
+  "code": "def myFunct(var_bc5a):\n\n    state_2444 = 0\n\n    while state_2444 < 5:\n\n        if state_2444 == 0:\n\n            if not var_bc5a:\n\n                return []\n\n            state_2444 += 1\n\n        if state_2444 == 1:\n\n            var_635c = []\n\n            state_2444 += 1\n\n        if state_2444 == 2:\n\n            for var_40fa in var_bc5a:\n\n                if var_40fa == ',':\n\n                    var_635c.append(' ')\n\n                else:\n\n                    var_635c.append(var_40fa)\n\n            state_2444 += 1\n\n        if state_2444 == 3:\n\n            var_635c = ''.join(var_635c)\n\n            state_2444 += 1\n\n        if state_2444 == 4:\n\n            return var_635c.split()\n\n            state_2444 += 1",
+  "stable_units": [
+    {
+      "unit_id": "U1",
+      "kind": "function",
+      "description": "myFunct function (name preserved even at L3)",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 45,
+        "end_col": 30
+      }
+    },
+    {
+      "unit_id": "U2",
+      "kind": "parameter",
+      "description": "Parameter (var_bc5a) — opaque rename from (s)",
+      "span": {
+        "start_line": 1,
+        "start_col": 12,
+        "end_line": 1,
+        "end_col": 20
+      }
+    },
+    {
+      "unit_id": "U_STATE",
+      "kind": "assignment",
+      "description": "state_2444 = 0 (state variable, different number than L2's 1578)",
+      "span": {
+        "start_line": 3,
+        "start_col": 4,
+        "end_line": 3,
+        "end_col": 18
+      },
+      "introduced_at": "L2"
+    },
+    {
+      "unit_id": "U_WHILE",
+      "kind": "loop",
+      "description": "while state_2444 < 5: (state-machine loop)",
+      "span": {
+        "start_line": 5,
+        "start_col": 4,
+        "end_line": 45,
+        "end_col": 30
+      },
+      "introduced_at": "L2"
+    },
+    {
+      "unit_id": "U3",
+      "kind": "state_block",
+      "description": "State 0: empty-check guard",
+      "span": {
+        "start_line": 7,
+        "start_col": 8,
+        "end_line": 13,
+        "end_col": 30
+      }
+    },
+    {
+      "unit_id": "U4",
+      "kind": "state_block",
+      "description": "State 1: var_635c = [] init",
+      "span": {
+        "start_line": 15,
+        "start_col": 8,
+        "end_line": 19,
+        "end_col": 30
+      }
+    },
+    {
+      "unit_id": "U5",
+      "kind": "state_block",
+      "description": "State 2: for var_40fa loop",
+      "span": {
+        "start_line": 21,
+        "start_col": 8,
+        "end_line": 33,
+        "end_col": 30
+      }
+    },
+    {
+      "unit_id": "U6",
+      "kind": "state_block",
+      "description": "State 3: join operation",
+      "span": {
+        "start_line": 35,
+        "start_col": 8,
+        "end_line": 39,
+        "end_col": 30
+      }
+    },
+    {
+      "unit_id": "U7",
+      "kind": "state_block",
+      "description": "State 4: return split",
+      "span": {
+        "start_line": 41,
+        "start_col": 8,
+        "end_line": 45,
+        "end_col": 30
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "ann_id": "A1",
+      "label": "RENAME",
+      "category": "rename",
+      "unit_id": "U2",
+      "span": {
+        "start_line": 1,
+        "start_col": 12,
+        "end_line": 1,
+        "end_col": 20
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 1,
+          "start_col": 12,
+          "end_line": 1,
+          "end_col": 13
+        }
+      },
+      "notes": "s → var_bc5a (same opaque name as L1)"
+    },
+    {
+      "ann_id": "A2",
+      "label": "RENAME",
+      "category": "rename",
+      "unit_id": "U4",
+      "span": {
+        "start_line": 17,
+        "start_col": 12,
+        "end_line": 17,
+        "end_col": 20
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 7,
+          "start_col": 4,
+          "end_line": 7,
+          "end_col": 10
+        }
+      },
+      "notes": "s_list → var_635c (same opaque name as L1)"
+    },
+    {
+      "ann_id": "A3",
+      "label": "RENAME",
+      "category": "rename",
+      "unit_id": "U5",
+      "span": {
+        "start_line": 23,
+        "start_col": 16,
+        "end_line": 23,
+        "end_col": 24
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 9,
+          "start_col": 8,
+          "end_line": 9,
+          "end_col": 14
+        }
+      },
+      "notes": "letter → var_40fa (loop variable, same opaque name as L1)"
+    },
+    {
+      "ann_id": "A4",
+      "label": "INTRO_STATE_VAR",
+      "category": "structural",
+      "unit_id": "U_STATE",
+      "span": {
+        "start_line": 3,
+        "start_col": 4,
+        "end_line": 3,
+        "end_col": 18
+      },
+      "notes": "New variable state_2444 = 0 (different state ID than L2's state_1578)"
+    },
+    {
+      "ann_id": "A5",
+      "label": "STATE_MACHINE_FLATTEN",
+      "category": "structural",
+      "unit_id": "U_WHILE",
+      "span": {
+        "start_line": 5,
+        "start_col": 4,
+        "end_line": 45,
+        "end_col": 30
+      },
+      "notes": "Same 5-state structure as L2, but combined with L1's opaque variable renames. L3 = L1 renames + L2 structure."
+    },
+    {
+      "ann_id": "A6",
+      "label": "STATE_MACHINE_FLATTEN",
+      "category": "structural",
+      "unit_id": "U3",
+      "span": {
+        "start_line": 7,
+        "start_col": 8,
+        "end_line": 13,
+        "end_col": 30
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 4,
+          "end_line": 5,
+          "end_col": 17
+        }
+      },
+      "notes": "State 0: guard now checks var_bc5a instead of s"
+    },
+    {
+      "ann_id": "A7",
+      "label": "STATE_MACHINE_FLATTEN",
+      "category": "structural",
+      "unit_id": "U5",
+      "span": {
+        "start_line": 21,
+        "start_col": 8,
+        "end_line": 33,
+        "end_col": 30
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 9,
+          "start_col": 4,
+          "end_line": 17,
+          "end_col": 38
+        }
+      },
+      "notes": "State 2: for-loop with renamed vars var_40fa, var_635c, var_bc5a"
+    }
+  ]
+}

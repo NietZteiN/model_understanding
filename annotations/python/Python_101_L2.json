@@ -1,0 +1,168 @@
+{
+  "snippet_id": "Python/101",
+  "language": "python",
+  "obfuscation_level": "L2",
+  "base_level": "L0",
+  "code": "def myFunct(s):\n\n    state_1578 = 0\n\n    while state_1578 < 5:\n\n        if state_1578 == 0:\n\n            if not s:\n\n                return []\n\n            state_1578 += 1\n\n        if state_1578 == 1:\n\n            s_list = []\n\n            state_1578 += 1\n\n        if state_1578 == 2:\n\n            for letter in s:\n\n                if letter == ',':\n\n                    s_list.append(' ')\n\n                else:\n\n                    s_list.append(letter)\n\n            state_1578 += 1\n\n        if state_1578 == 3:\n\n            s_list = ''.join(s_list)\n\n            state_1578 += 1\n\n        if state_1578 == 4:\n\n            return s_list.split()\n\n            state_1578 += 1",
+  "stable_units": [
+    {
+      "unit_id": "U1",
+      "kind": "function",
+      "description": "myFunct function (name preserved at L2)",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 45,
+        "end_col": 30
+      }
+    },
+    {
+      "unit_id": "U2",
+      "kind": "parameter",
+      "description": "Parameter (s) \u2014 name preserved at L2",
+      "span": {
+        "start_line": 1,
+        "start_col": 12,
+        "end_line": 1,
+        "end_col": 14
+      }
+    },
+    {
+      "unit_id": "U_STATE",
+      "kind": "assignment",
+      "description": "state_1578 = 0 (NEW: state variable init)",
+      "span": {
+        "start_line": 3,
+        "start_col": 4,
+        "end_line": 3,
+        "end_col": 18
+      },
+      "introduced_at": "L2"
+    },
+    {
+      "unit_id": "U_WHILE",
+      "kind": "loop",
+      "description": "while state_1578 < 5: (NEW: state-machine loop)",
+      "span": {
+        "start_line": 5,
+        "start_col": 4,
+        "end_line": 45,
+        "end_col": 30
+      },
+      "introduced_at": "L2"
+    },
+    {
+      "unit_id": "U3",
+      "kind": "state_block",
+      "description": "State 0: empty-check guard (was U3 in L0)",
+      "span": {
+        "start_line": 7,
+        "start_col": 8,
+        "end_line": 13,
+        "end_col": 30
+      }
+    },
+    {
+      "unit_id": "U4",
+      "kind": "state_block",
+      "description": "State 1: s_list = [] init (was U4 in L0)",
+      "span": {
+        "start_line": 15,
+        "start_col": 8,
+        "end_line": 19,
+        "end_col": 30
+      }
+    },
+    {
+      "unit_id": "U5",
+      "kind": "state_block",
+      "description": "State 2: for letter loop (was U5/U5a in L0)",
+      "span": {
+        "start_line": 21,
+        "start_col": 8,
+        "end_line": 33,
+        "end_col": 30
+      }
+    },
+    {
+      "unit_id": "U6",
+      "kind": "state_block",
+      "description": "State 3: join operation (was U6 in L0)",
+      "span": {
+        "start_line": 35,
+        "start_col": 8,
+        "end_line": 39,
+        "end_col": 30
+      }
+    },
+    {
+      "unit_id": "U7",
+      "kind": "state_block",
+      "description": "State 4: return split (was U7 in L0)",
+      "span": {
+        "start_line": 41,
+        "start_col": 8,
+        "end_line": 45,
+        "end_col": 30
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "ann_id": "A1",
+      "label": "INTRO_STATE_VAR",
+      "category": "structural",
+      "unit_id": "U_STATE",
+      "span": {
+        "start_line": 3,
+        "start_col": 4,
+        "end_line": 3,
+        "end_col": 18
+      },
+      "notes": "New variable state_1578 = 0 introduced to control dispatching"
+    },
+    {
+      "ann_id": "A2",
+      "label": "STATE_MACHINE_FLATTEN",
+      "category": "structural",
+      "span": {
+        "start_line": 5,
+        "start_col": 0,
+        "end_line": 45,
+        "end_col": 26
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 0,
+          "end_line": 21,
+          "end_col": 25
+        }
+      }
+    },
+    {
+      "ann_id": "A_M_M2mm",
+      "label": "STATE_MACHINE_FLATTEN",
+      "category": "structural",
+      "span": {
+        "start_line": 5,
+        "start_col": 0,
+        "end_line": 45,
+        "end_col": 26
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 3,
+          "start_col": 0,
+          "end_line": 21,
+          "end_col": 25
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M2mm"
+    }
+  ]
+}

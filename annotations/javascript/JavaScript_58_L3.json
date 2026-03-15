@@ -1,0 +1,204 @@
+{
+  "snippet_id": "JavaScript/58",
+  "language": "javascript",
+  "obfuscation_level": "L3",
+  "base_level": "L0",
+  "code": "const common = (a, b) => {\n    var c = new Set();\n    for (const d of a)\n        for (const e of b)\n            if (d == e)\n                c['add'](d);\n    return [...c]['sort']();\n};",
+  "stable_units": [
+    {
+      "unit_id": "U_ROOT",
+      "kind": "function",
+      "description": "Main function/snippet container",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 8,
+        "end_col": 2
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "label": "PROP_ACCESS_BRACKET",
+      "category": "structural",
+      "span": {
+        "start_line": 6,
+        "start_col": 17,
+        "end_line": 6,
+        "end_col": 24
+      },
+      "notes": "Auto-detected bracket property access",
+      "ann_id": "A1",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "PROP_ACCESS_BRACKET",
+      "category": "structural",
+      "span": {
+        "start_line": 7,
+        "start_col": 17,
+        "end_line": 7,
+        "end_col": 25
+      },
+      "notes": "Auto-detected bracket property access",
+      "ann_id": "A2",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 16,
+        "end_line": 1,
+        "end_col": 17
+      },
+      "notes": "Auto-detected rename: a",
+      "ann_id": "A3",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 3,
+        "start_col": 20,
+        "end_line": 3,
+        "end_col": 21
+      },
+      "notes": "Auto-detected rename: a",
+      "ann_id": "A4",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 19,
+        "end_line": 1,
+        "end_col": 20
+      },
+      "notes": "Auto-detected rename: b",
+      "ann_id": "A5",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 4,
+        "start_col": 24,
+        "end_line": 4,
+        "end_col": 25
+      },
+      "notes": "Auto-detected rename: b",
+      "ann_id": "A6",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 4,
+        "start_col": 19,
+        "end_line": 4,
+        "end_col": 20
+      },
+      "notes": "Auto-detected rename: e",
+      "ann_id": "A7",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 5,
+        "start_col": 21,
+        "end_line": 5,
+        "end_col": 22
+      },
+      "notes": "Auto-detected rename: e",
+      "ann_id": "A8",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 3,
+        "start_col": 15,
+        "end_line": 3,
+        "end_col": 16
+      },
+      "notes": "Auto-detected rename: d",
+      "ann_id": "A9",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 5,
+        "start_col": 16,
+        "end_line": 5,
+        "end_col": 17
+      },
+      "notes": "Auto-detected rename: d",
+      "ann_id": "A10",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 6,
+        "start_col": 25,
+        "end_line": 6,
+        "end_col": 26
+      },
+      "notes": "Auto-detected rename: d",
+      "ann_id": "A11",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 2,
+        "start_col": 8,
+        "end_line": 2,
+        "end_col": 9
+      },
+      "notes": "Auto-detected rename: c",
+      "ann_id": "A12",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 6,
+        "start_col": 16,
+        "end_line": 6,
+        "end_col": 17
+      },
+      "notes": "Auto-detected rename: c",
+      "ann_id": "A13",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 7,
+        "start_col": 15,
+        "end_line": 7,
+        "end_col": 16
+      },
+      "notes": "Auto-detected rename: c",
+      "ann_id": "A14",
+      "unit_id": "U_ROOT"
+    }
+  ]
+}

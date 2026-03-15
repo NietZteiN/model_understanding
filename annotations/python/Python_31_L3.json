@@ -1,0 +1,155 @@
+{
+  "snippet_id": "Python/31",
+  "language": "Python",
+  "obfuscation_level": "L3",
+  "base_level": "L0",
+  "code": "def myFunct(var_68f8):\n\n    state_3011 = 0\n\n    while state_3011 < 3:\n\n        if state_3011 == 0:\n\n            if var_68f8 < 2:\n\n                return False\n\n            state_3011 += 1\n\n        if state_3011 == 1:\n\n            for var_ac20 in range(2, var_68f8 - 1):\n\n                if var_68f8 % var_ac20 == 0:\n\n                    return False\n\n            state_3011 += 1\n\n        if state_3011 == 2:\n\n            return True\n\n            state_3011 += 1",
+  "stable_units": [
+    {
+      "unit_id": "U_ROOT",
+      "kind": "function",
+      "description": "Main function/snippet container",
+      "span": {
+        "start_line": 1,
+        "start_col": 0,
+        "end_line": 29,
+        "end_col": 27
+      }
+    }
+  ],
+  "annotations": [
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 1,
+        "start_col": 12,
+        "end_line": 1,
+        "end_col": 20
+      },
+      "notes": "Auto-detected rename: var_68f8",
+      "ann_id": "A1",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 9,
+        "start_col": 15,
+        "end_line": 9,
+        "end_col": 23
+      },
+      "notes": "Auto-detected rename: var_68f8",
+      "ann_id": "A2",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 17,
+        "start_col": 37,
+        "end_line": 17,
+        "end_col": 45
+      },
+      "notes": "Auto-detected rename: var_68f8",
+      "ann_id": "A3",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 19,
+        "start_col": 19,
+        "end_line": 19,
+        "end_col": 27
+      },
+      "notes": "Auto-detected rename: var_68f8",
+      "ann_id": "A4",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 17,
+        "start_col": 16,
+        "end_line": 17,
+        "end_col": 24
+      },
+      "notes": "Auto-detected rename: var_ac20",
+      "ann_id": "A6",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "label": "RENAME",
+      "category": "rename",
+      "span": {
+        "start_line": 19,
+        "start_col": 30,
+        "end_line": 19,
+        "end_col": 38
+      },
+      "notes": "Auto-detected rename: var_ac20",
+      "ann_id": "A7",
+      "unit_id": "U_ROOT"
+    },
+    {
+      "ann_id": "A8",
+      "label": "INTRO_STATE_VAR",
+      "category": "structural",
+      "span": {
+        "start_line": 3,
+        "start_col": 5,
+        "end_line": 3,
+        "end_col": 18
+      },
+      "notes": "Auto-detected rename: state_3011"
+    },
+    {
+      "ann_id": "A9",
+      "label": "STATE_MACHINE_FLATTEN",
+      "category": "structural",
+      "span": {
+        "start_line": 1,
+        "start_col": 2,
+        "end_line": 29,
+        "end_col": 27
+      },
+      "notes": "",
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 1,
+          "start_col": 0,
+          "end_line": 13,
+          "end_col": 15
+        }
+      }
+    },
+    {
+      "ann_id": "A_M_M9",
+      "label": "STATE_MACHINE_FLATTEN",
+      "category": "structural",
+      "span": {
+        "start_line": 1,
+        "start_col": 2,
+        "end_line": 29,
+        "end_col": 27
+      },
+      "base_ref": {
+        "level": "L0",
+        "span": {
+          "start_line": 1,
+          "start_col": 0,
+          "end_line": 13,
+          "end_col": 15
+        }
+      },
+      "notes": "",
+      "mirror_of": "L0:A_M9"
+    }
+  ]
+}

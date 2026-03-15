@@ -1,0 +1,147 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Standoff Annotation Schema",
+    "type": "object",
+    "required": [
+        "snippet_id",
+        "language",
+        "obfuscation_level",
+        "code",
+        "stable_units",
+        "annotations"
+    ],
+    "properties": {
+        "snippet_id": {
+            "type": "string"
+        },
+        "language": {
+            "type": "string",
+            "enum": [
+                "javascript",
+                "python"
+            ]
+        },
+        "obfuscation_level": {
+            "type": "string",
+            "enum": [
+                "L0",
+                "L1",
+                "L1b",
+                "L2",
+                "L3"
+            ]
+        },
+        "base_level": {
+            "type": "string",
+            "default": "L0"
+        },
+        "code": {
+            "type": "string"
+        },
+        "stable_units": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "required": [
+                    "unit_id",
+                    "kind",
+                    "span"
+                ],
+                "properties": {
+                    "unit_id": {
+                        "type": "string"
+                    },
+                    "kind": {
+                        "type": "string"
+                    },
+                    "description": {
+                        "type": "string"
+                    },
+                    "span": {
+                        "$ref": "#/definitions/span"
+                    },
+                    "introduced_at": {
+                        "type": "string"
+                    }
+                }
+            }
+        },
+        "annotations": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "required": [
+                    "ann_id",
+                    "label",
+                    "category",
+                    "unit_id",
+                    "span"
+                ],
+                "properties": {
+                    "ann_id": {
+                        "type": "string"
+                    },
+                    "label": {
+                        "type": "string"
+                    },
+                    "category": {
+                        "type": "string"
+                    },
+                    "unit_id": {
+                        "type": "string"
+                    },
+                    "span": {
+                        "$ref": "#/definitions/span"
+                    },
+                    "base_ref": {
+                        "type": "object",
+                        "properties": {
+                            "level": {
+                                "type": "string"
+                            },
+                            "span": {
+                                "$ref": "#/definitions/span"
+                            }
+                        }
+                    },
+                    "notes": {
+                        "type": "string"
+                    }
+                }
+            }
+        }
+    },
+    "definitions": {
+        "span": {
+            "type": "object",
+            "required": [
+                "start_line",
+                "start_col",
+                "end_line",
+                "end_col"
+            ],
+            "properties": {
+                "start_line": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "description": "Start line (1-indexed)"
+                },
+                "start_col": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "description": "Start column (0-indexed)"
+                },
+                "end_line": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "description": "End line (1-indexed)"
+                },
+                "end_col": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "description": "End column (0-indexed, exclusive)"
+                }
+            }
+        }
+    }
+}
